@@ -59,10 +59,14 @@ async function main() {
           <h3><a class="card-link" href="/shop/${esc(x.id)}/">${esc(x.name)}</a></h3>
           <p>${esc(x.blurb)}</p>
           <div class="shop-buy">
-            <span class="price">${money(x.price)}</span>
-            ${x.available
-              ? `<button type="button" class="btn btn-small" data-add="${esc(x.id)}">Add to cart</button>`
-              : `<span class="muted">Sold out</span>`}
+            <span class="price">${x.askOnly ? "Made to order" : money(x.price)}</span>
+            ${x.askOnly
+              ? `<a class="btn btn-small" href="/#contact" data-ask="${esc(x.name)}">Ask Gene</a>`
+              : !x.available
+              ? `<span class="muted">Sold out</span>`
+              : x.options || x.personalize
+              ? `<a class="btn btn-small" href="/shop/${esc(x.id)}/">${x.personalize ? "Add a name" : "Choose " + esc(x.options.label.toLowerCase())}</a>`
+              : `<button type="button" class="btn btn-small" data-add="${esc(x.id)}">Add to cart</button>`}
           </div>
         </div>
       </article>`;
@@ -128,6 +132,8 @@ async function main() {
 
     const status = document.querySelector("[data-shop-status]");
     grid.addEventListener("click", (e) => {
+      const ask = e.target.closest("[data-ask]");
+      if (ask) { const msg = document.getElementById("c-msg"); if (msg && !msg.value) msg.value = `Hi Gene, I'm interested in the ${ask.dataset.ask}. `; return; }
       const b = e.target.closest("[data-add]"); if (!b) return;
       addToCart({ kind: "shop", id: b.dataset.add, qty: 1 });
       const item = items.find((x) => x.id === b.dataset.add);

@@ -50,8 +50,19 @@
 
       if (raw.kind === "shop") {
         var sp = (catalog.shop && catalog.shop.items || []).find(function (x) { return x.id === raw.id; });
-        if (!sp || !sp.show || !sp.available) { errors.push("Item " + n + ": that piece is no longer available."); return; }
-        items.push({ kind: "shop", id: sp.id, name: sp.name, qty: qty });
+        if (!sp || !sp.show || !sp.available || sp.askOnly || typeof sp.price !== "number") { errors.push("Item " + n + ": that piece is no longer available."); return; }
+        var shopIt = { kind: "shop", id: sp.id, name: sp.name, qty: qty };
+        if (sp.options) {
+          var ch = (sp.options.choices || []).find(function (c) { return c.id === raw.option; });
+          if (!ch) { errors.push("Item " + n + ": pick a " + String(sp.options.label || "option").toLowerCase() + " for " + sp.name + "."); return; }
+          shopIt.option = ch.id;
+        }
+        if (sp.personalize) {
+          var t = cleanText(raw.text, sp.personalize.max || 14);
+          if (t === null) { errors.push("Item " + n + ": the name for " + sp.name + " can be up to " + (sp.personalize.max || 14) + " letters, numbers, spaces and simple punctuation."); return; }
+          shopIt.text = t;
+        }
+        items.push(shopIt);
         return;
       }
 
@@ -88,7 +99,10 @@
     items.forEach(function (it) {
       if (it.kind === "shop") {
         var sp = catalog.shop.items.find(function (x) { return x.id === it.id; });
-        lines.push({ title: sp.name, description: "Ready-made · printed by Gene", unit: sp.price, qty: it.qty });
+        var extras = [];
+        if (it.option) extras.push(sp.options.label + ": " + sp.options.choices.find(function (c) { return c.id === it.option; }).label);
+        if (it.text) extras.push("“" + it.text + "”");
+        lines.push({ title: sp.name + (it.text ? ": “" + it.text + "”" : ""), description: ["Printed by Gene"].concat(extras).join(" · "), unit: sp.price, qty: it.qty });
         return;
       }
       var p = catalog.products[it.kind];

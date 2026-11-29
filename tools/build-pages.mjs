@@ -37,15 +37,16 @@ function page(x) {
     image: imgs.map((i) => SITE + i),
     brand: { "@type": "Brand", name: "Gene Generated" },
     category: [w.dept && w.dept.label, w.sub && w.sub.label, x.type].filter(Boolean).join(" > "),
-    offers: {
+    offers: x.askOnly ? undefined : {
       "@type": "Offer", url, priceCurrency: (catalog.currency || "usd").toUpperCase(),
       price: (x.price / 100).toFixed(2),
       availability: x.available ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
       itemCondition: "https://schema.org/NewCondition",
     },
   };
+  const priceText = (y) => (y.askOnly ? "Made to order" : money(y.price));
   const tag = [w.sub && w.sub.label, x.type].filter(Boolean).join(" · ");
-  const card = (y) => `<a class="shop-card shop-link" href="/shop/${esc(y.id)}/"><div class="shop-img"><img src="${esc(y.images[0])}" alt="" loading="lazy" width="1000" height="1000"></div><div class="shop-body"><h3>${esc(y.name)}</h3><div class="shop-buy"><span class="price">${money(y.price)}</span></div></div></a>`;
+  const card = (y) => `<a class="shop-card shop-link" href="/shop/${esc(y.id)}/"><div class="shop-img"><img src="${esc(y.images[0])}" alt="" loading="lazy" width="1000" height="1000"></div><div class="shop-body"><h3>${esc(y.name)}</h3><div class="shop-buy"><span class="price">${priceText(y)}</span></div></div></a>`;
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -56,13 +57,13 @@ function page(x) {
   <meta name="theme-color" content="#0a0f24">
   <link rel="canonical" href="${url}">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-  <meta property="og:title" content="${esc(x.name)} · ${money(x.price)}">
+  <meta property="og:title" content="${esc(x.name)} · ${priceText(x)}">
   <meta property="og:description" content="${esc(x.blurb)}">
   <meta property="og:type" content="product">
   <meta property="og:url" content="${url}">
   <meta property="og:image" content="${SITE}${esc(imgs[0])}">
-  <meta property="product:price:amount" content="${(x.price / 100).toFixed(2)}">
-  <meta property="product:price:currency" content="USD">
+  ${x.askOnly ? "" : `<meta property="product:price:amount" content="${(x.price / 100).toFixed(2)}">
+  <meta property="product:price:currency" content="USD">`}
   <link rel="stylesheet" href="/styles.css">
   <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
   <script src="/assets/js/pricing.js" defer></script>
@@ -94,11 +95,15 @@ function page(x) {
       <div class="pp-info">
         <p class="shop-cat">${esc(tag)}</p>
         <h1>${esc(x.name)}</h1>
-        <p class="pp-price">${money(x.price)}</p>
+        <p class="pp-price">${priceText(x)}</p>
         <p class="lede">${esc(x.blurb)}</p>
         <ul class="facts">${(x.details && x.details.length ? x.details : DEFAULT_DETAILS).map((d) => `<li>${esc(d)}</li>`).join("")}</ul>
         <div class="pp-buy">
-          ${x.available ? `<button type="button" class="btn" data-add="${esc(x.id)}">Add to cart · ${money(x.price)}</button>` : `<p class="muted">Sold out for now. <a href="/#contact">Ask Gene</a> about the next batch.</p>`}
+          ${x.askOnly ? `<p><a class="btn" href="/#contact">Ask Gene for a quote</a></p>`
+          : !x.available ? `<p class="muted">Sold out for now. <a href="/#contact">Ask Gene</a> about the next batch.</p>`
+          : `${x.options ? `<div class="field"><span class="label" id="opt-l">${esc(x.options.label)}</span><div class="pick" role="radiogroup" aria-labelledby="opt-l">${x.options.choices.map((c, i) => `<label><input type="radio" name="option" value="${esc(c.id)}"${i === 0 ? " checked" : ""}> ${esc(c.label)}</label>`).join("")}</div></div>` : ""}
+          ${x.personalize ? `<div class="field"><label for="pp-text">${esc(x.personalize.label)}</label><input type="text" id="pp-text" maxlength="${x.personalize.max || 14}" autocomplete="off" autocapitalize="words" spellcheck="false" required><p class="help">Up to ${x.personalize.max || 14} letters.</p></div>` : ""}
+          <button type="button" class="btn" data-add="${esc(x.id)}">Add to cart · ${money(x.price)}</button>`}
           <p class="help" data-add-status role="status" aria-live="polite"></p>
         </div>
       </div>

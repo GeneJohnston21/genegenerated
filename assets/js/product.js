@@ -21,12 +21,22 @@ async function main() {
   const status = document.querySelector("[data-add-status]");
   const { catalog } = await loadData();
   const item = catalog.shop.items.find((x) => x.id === id);
-  if (btn && (!item || !item.show || !item.available)) {
+  if (btn && (!item || !item.show || !item.available || item.askOnly)) {
     btn.disabled = true; btn.textContent = "Sold out for now";
     return;
   }
   btn?.addEventListener("click", () => {
-    addToCart({ kind: "shop", id, qty: 1 });
+    const entry = { kind: "shop", id, qty: 1 };
+    const opt = document.querySelector('input[name="option"]:checked');
+    if (opt) entry.option = opt.value;
+    const txt = document.getElementById("pp-text");
+    if (txt) {
+      if (!txt.value.trim()) { status.textContent = "Type the name you want on it first."; txt.focus(); return; }
+      const check = globalThis.GGPricing.priceCart([{ ...entry, text: txt.value }], catalog, { items: [] });
+      if (!check.ok) { status.textContent = check.errors[0].replace(/^Item 1: /, ""); txt.focus(); return; }
+      entry.text = check.items[0].text;
+    }
+    addToCart(entry);
     const label = btn.textContent;
     btn.textContent = "Added ✓";
     setTimeout(() => (btn.textContent = label), 1600);
