@@ -301,13 +301,12 @@
         "name": "Skeleton Hand Controller Holder",
         "category": "controller-holders",
         "type": "Controller holder",
-        "blurb": "A bony hand in shimmering silk plastic that holds a game controller upright. Pick purple or blue.",
+        "blurb": "A bony hand in shimmering silk plastic that holds a game controller upright. Shown in purple; also comes in blue.",
         "price": 2000,
         "images": [
           "/assets/img/shop/hand-controller-holder-purple-1.jpg",
-          "/assets/img/shop/hand-controller-holder-blue-1.jpg",
           "/assets/img/shop/hand-controller-holder-purple-2.jpg",
-          "/assets/img/shop/hand-controller-holder-blue-2.jpg"
+          "/assets/img/shop/hand-controller-holder-blue-1.jpg"
         ],
         "show": true,
         "available": true,
