@@ -55,10 +55,13 @@ exports.handler = async (event) => {
   // Real-money checkout only for prices Gene has confirmed: everything (pricesConfirmed), or a
   // cart of ready-made pieces only (shop.pricesConfirmed) with the shipping rate confirmed too.
   const shopOnly = priced.items.every((it) => it.kind === "shop");
-  const liveOk = catalog.pricesConfirmed ||
-    (shopOnly && catalog.shop && catalog.shop.pricesConfirmed && (!priced.needsShipping || catalog.shipping.confirmed));
-  if (/^(sk|rk)_live_/.test(key) && !liveOk) {
+  // A shipped order also needs the shipping rate confirmed (shipping.confirmed), whichever prices apply.
+  const pricesOk = catalog.pricesConfirmed || (shopOnly && catalog.shop && catalog.shop.pricesConfirmed);
+  if (/^(sk|rk)_live_/.test(key) && !pricesOk) {
     return json(503, { error: "Checkout is paused while prices are being finalized. Please order at the table." });
+  }
+  if (/^(sk|rk)_live_/.test(key) && priced.needsShipping && !catalog.shipping.confirmed) {
+    return json(503, { error: "Shipping isn't available yet. Choose local pickup, or order at the table." });
   }
 
   const origin = siteOrigin(event);

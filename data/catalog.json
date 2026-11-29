@@ -1,11 +1,11 @@
 {
   "_readme": "Prices are in cents. Checkout reads this file, so the site and the charge always match. Set pricesConfirmed to true once Gene has confirmed every number below; until then the site shows TODO badges and live (real-money) checkout is refused.",
-  "pricesConfirmed": false,
+  "pricesConfirmed": true,
   "currency": "usd",
   "products": {
     "name": {
       "label": "Name ornament",
-      "unit": 1800,
+      "unit": 2000,
       "bundle": {
         "size": 3,
         "price": 4500
@@ -13,11 +13,11 @@
     },
     "photo": {
       "label": "Photo ornament",
-      "unit": 2200
+      "unit": 2500
     },
     "table": {
       "label": "Ornament from the table",
-      "unit": 1800,
+      "unit": 2000,
       "bundle": {
         "size": 3,
         "price": 4500
@@ -26,7 +26,7 @@
   },
   "photoInstall": {
     "label": "Gene installs your photo",
-    "price": 300
+    "price": 500
   },
   "shipping": {
     "label": "Flat-rate US shipping",
@@ -213,7 +213,7 @@
         "category": "christmas",
         "type": "Sponge holder",
         "blurb": "Santa sits on the edge of the sink with his legs dangling and holds your scrub sponge so it can dry. Red, white and black with a gold sack.",
-        "price": 1200,
+        "price": 1500,
         "images": [
           "/assets/img/shop/santa-sponge-holder-1.jpg",
           "/assets/img/shop/santa-sponge-holder-2.jpg"
@@ -227,7 +227,7 @@
         "category": "christmas",
         "type": "Figurines",
         "blurb": "A set of three slim angels in shimmering charcoal with gold wings: one with a heart, one with a halo, one with a star.",
-        "price": 1800,
+        "price": 2000,
         "images": [
           "/assets/img/shop/angel-trio-1.jpg",
           "/assets/img/shop/angel-trio-2.jpg"
@@ -255,7 +255,7 @@
         "category": "christmas",
         "type": "Trinket box",
         "blurb": "A silver bauble with holly and star relief that opens into a little box for jewelry, a gift card or a note.",
-        "price": 1400,
+        "price": 1500,
         "images": [
           "/assets/img/shop/ornament-trinket-box-1.jpg",
           "/assets/img/shop/ornament-trinket-box-2.jpg"
@@ -269,7 +269,7 @@
         "category": "christmas",
         "type": "Ornament",
         "blurb": "A red star with a green border and snowflakes, with any name raised across the front. Hang it on the tree or tie it to a gift. (Trinket box sold separately.)",
-        "price": 600,
+        "price": 1000,
         "images": [
           "/assets/img/shop/olivia-star-1.jpg",
           "/assets/img/shop/olivia-star-2.jpg"
@@ -287,7 +287,7 @@
         "category": "controller-holders",
         "type": "Controller holder",
         "blurb": "An armored knight in copper on a cracked-stone base, holding your controller in his hands.",
-        "price": 3200,
+        "price": 3500,
         "images": [
           "/assets/img/shop/knight-controller-holder-1.jpg",
           "/assets/img/shop/knight-controller-holder-2.jpg"
@@ -301,7 +301,7 @@
         "category": "controller-holders",
         "type": "Controller holder",
         "blurb": "A bony hand in shimmering silk plastic that holds a game controller upright. Pick purple or blue.",
-        "price": 1600,
+        "price": 2000,
         "images": [
           "/assets/img/shop/hand-controller-holder-purple-1.jpg",
           "/assets/img/shop/hand-controller-holder-blue-1.jpg",
@@ -374,7 +374,7 @@
         "category": "flexi",
         "type": "Articulated dog",
         "blurb": "A posable French bulldog in sunglasses, with a second big-eyed head to swap in.",
-        "price": 2400,
+        "price": 2500,
         "images": [
           "/assets/img/shop/frenchie-1.jpg",
           "/assets/img/shop/frenchie-2.jpg"
@@ -388,7 +388,7 @@
         "category": "flexi",
         "type": "Articulated dinosaur",
         "blurb": "A wiggly, posable ankylosaurus in olive green with copper armor.",
-        "price": 1400,
+        "price": 1500,
         "images": [
           "/assets/img/shop/ankylosaurus-1.jpg",
           "/assets/img/shop/ankylosaurus-2.jpg"
@@ -402,7 +402,7 @@
         "category": "flexi",
         "type": "Articulated dragon",
         "blurb": "A cobalt skeleton dragon with white horns, claws and wings. Every joint moves.",
-        "price": 1800,
+        "price": 2000,
         "images": [
           "/assets/img/shop/skeleton-dragon-blue-1.jpg",
           "/assets/img/shop/skeleton-dragon-blue-2.jpg"
@@ -430,7 +430,7 @@
         "category": "flexi",
         "type": "Articulated skeleton",
         "blurb": "A posable bone-colored dog skeleton.",
-        "price": 800,
+        "price": 1000,
         "images": [
           "/assets/img/shop/skeleton-dog-1.jpg",
           "/assets/img/shop/skeleton-dog-2.jpg"
@@ -444,7 +444,7 @@
         "category": "flexi",
         "type": "Articulated skeleton",
         "blurb": "A posable bone-colored cat skeleton.",
-        "price": 800,
+        "price": 1000,
         "images": [
           "/assets/img/shop/skeleton-cat-1.jpg",
           "/assets/img/shop/skeleton-cat-2.jpg"
@@ -458,7 +458,7 @@
         "category": "flexi",
         "type": "Articulated skeleton",
         "blurb": "A posable bone-colored horse skeleton.",
-        "price": 800,
+        "price": 1000,
         "images": [
           "/assets/img/shop/skeleton-horse-1.jpg",
           "/assets/img/shop/skeleton-horse-2.jpg"
@@ -472,7 +472,7 @@
         "category": "flexi",
         "type": "Articulated skeleton",
         "blurb": "A posable bone-colored T. rex skeleton.",
-        "price": 800,
+        "price": 1000,
         "images": [
           "/assets/img/shop/skeleton-trex-1.jpg",
           "/assets/img/shop/skeleton-trex-2.jpg"
@@ -486,7 +486,7 @@
         "category": "flexi",
         "type": "Articulated skeleton",
         "blurb": "A posable bone-colored triceratops skeleton.",
-        "price": 800,
+        "price": 1000,
         "images": [
           "/assets/img/shop/skeleton-triceratops-1.jpg",
           "/assets/img/shop/skeleton-triceratops-2.jpg"
@@ -500,7 +500,7 @@
         "category": "flexi",
         "type": "Articulated robot",
         "blurb": "A posable robot in shimmering purple, green and blue, with a spiked mace for one hand.",
-        "price": 800,
+        "price": 1000,
         "images": [
           "/assets/img/shop/robot-1.jpg"
         ],
