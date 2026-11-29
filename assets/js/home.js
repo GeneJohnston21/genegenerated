@@ -113,7 +113,7 @@ async function main() {
       if (current === "all") { show = items; links = offers; }
       else if (subOf[current]) { const s = subOf[current].sub; show = s.offer ? [] : items.filter((x) => x.category === current); links = s.offer ? [s] : []; }
       else { const ids = dept.subs.map((s) => s.id); show = items.filter((x) => ids.includes(x.category)); links = dept.subs.filter((s) => s.offer); }
-      grid.innerHTML = show.map(card).join("") + links.map(linkCard).join("");
+      grid.innerHTML = links.map(linkCard).join("") + show.map(card).join("");
     };
     render();
 
