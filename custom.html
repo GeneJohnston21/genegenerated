@@ -57,7 +57,7 @@
             <!-- TODO(Gene): the photo you used and a photo of your faux-marble bust, 1000x1000 each.
                  Put them in assets/img/custom/ and swap the two .ph divs for <img> tags. -->
             <div class="ph"><b>Photo</b><span>Before: the photo Gene worked from <span class="todo">TODO: Gene's photo</span></span></div>
-            <div class="ph"><b>Bust</b><span>After: the finished faux-marble bust <span class="todo">TODO: bust photo</span></span></div>
+            <img src="/assets/img/custom/bust-1.jpg" alt="A finished faux-marble bust of a smiling bearded man in a blazer" width="1000" height="1000" loading="lazy">
             <figcaption>From one photo to a faux-marble bust.</figcaption>
           </figure>
           <div>
@@ -77,7 +77,31 @@
       </div>
     </section>
 
-    <section class="section" id="ornaments" aria-labelledby="orn-title">
+    <section class="section" id="drawings" aria-labelledby="drawings-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Drawings into figures</p>
+          <h2 id="drawings-title">Your kid's drawing, as a figure</h2>
+          <p>Send a photo or scan of a drawing. Gene models it in 3D, keeps the colors and the wobbly lines that make it theirs, and prints it. <span class="todo">TODO: Gene's starting price</span></p>
+        </div>
+        <div class="bust-grid">
+          <figure class="bust-pair">
+            <img src="/assets/img/custom/fox-drawing.jpg" alt="A child's marker drawing of a fox in a striped red and blue sweater, labelled fox, with a list of colors" width="1000" height="1000" loading="lazy">
+            <img src="/assets/img/custom/fox-figures.jpg" alt="Two 3D-printed fox figures, a big one and a small one, in the same colors as the drawing" width="1000" height="1000" loading="lazy">
+            <figcaption>The drawing, and the foxes Gene printed from it.</figcaption>
+          </figure>
+          <div>
+            <ol class="steps steps-1">
+              <li><strong>Send the drawing.</strong> A flat, well-lit photo or a scan. A list of colors helps.</li>
+              <li><strong>Gene sends a preview.</strong> You see the 3D model and a price before anything prints.</li>
+              <li><strong>Approve and it prints.</strong> Pick it up locally or have it shipped.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band" id="ornaments" aria-labelledby="orn-title">
       <div class="wrap narrow">
         <div class="section-head">
           <p class="eyebrow">Custom ornaments</p>
@@ -88,7 +112,7 @@
       </div>
     </section>
 
-    <section class="section band" id="quote" aria-labelledby="quote-title">
+    <section class="section" id="quote" aria-labelledby="quote-title">
       <div class="wrap narrow">
         <div class="section-head">
           <p class="eyebrow">Get a quote</p>
@@ -102,6 +126,7 @@
             <span class="label" id="q-what-l">What would you like?</span>
             <div class="pick" role="radiogroup" aria-labelledby="q-what-l">
               <label><input type="radio" name="what" value="Bust" checked> A bust</label>
+              <label><input type="radio" name="what" value="Drawing figure"> A figure from a drawing</label>
               <label><input type="radio" name="what" value="Ornament"> An ornament</label>
               <label><input type="radio" name="what" value="Something else"> Something else</label>
             </div>

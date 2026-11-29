@@ -34,9 +34,9 @@ function wireQuote() {
   const bustOnly = form.querySelector("[data-bust-only]");
   const hint = form.querySelector("[data-photo-hint]");
   const sync = () => {
-    const bust = form.querySelector('input[name="what"]:checked').value === "Bust";
-    bustOnly.hidden = !bust;
-    hint.textContent = bust ? "(required for a bust)" : "(optional)";
+    const what = form.querySelector('input[name="what"]:checked').value;
+    bustOnly.hidden = what !== "Bust";
+    hint.textContent = what === "Bust" ? "(required for a bust)" : what === "Drawing figure" ? "(required: the drawing)" : "(optional)";
   };
   form.addEventListener("change", (e) => { if (e.target.name === "what") sync(); });
   sync();
@@ -45,9 +45,9 @@ function wireQuote() {
     e.preventDefault();
     err.hidden = true;
     const fd = new FormData(form);
-    const bust = fd.get("what") === "Bust";
+    const what = fd.get("what");
     const p1 = form.querySelector("#q-photo1").files[0];
-    if (bust && !p1) { err.textContent = "Please add a photo so Gene can quote the bust."; err.hidden = false; form.querySelector("#q-photo1").focus(); return; }
+    if ((what === "Bust" || what === "Drawing figure") && !p1) { err.textContent = what === "Bust" ? "Please add a photo so Gene can quote the bust." : "Please add a photo or scan of the drawing."; err.hidden = false; form.querySelector("#q-photo1").focus(); return; }
     btn.disabled = true; const label = btn.textContent; btn.textContent = "Sending…";
     try {
       let total = 0;
@@ -59,7 +59,7 @@ function wireQuote() {
         total += small.size;
         fd.append(key, small, small.name);
       }
-      if (!bust) { fd.delete("size"); fd.delete("finish"); }
+      if (what !== "Bust") { fd.delete("size"); fd.delete("finish"); }
       if (total > LIMIT) throw new Error("Those photos are too large to send. Try one photo, or a smaller one.");
       const res = await fetch("/", { method: "POST", body: fd });
       if (!res.ok) throw new Error("The form couldn't be sent just now. Please try again, or email Gene.");

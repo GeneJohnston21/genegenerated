@@ -206,6 +206,320 @@
         "show": true,
         "available": true,
         "_note": "Gene holds a commercial licence for the model from its maker (13 Nov 2026). Never name or tag it after any film or book character."
+      },
+      {
+        "id": "santa-sponge-holder",
+        "name": "Santa Sponge Holder",
+        "category": "christmas",
+        "type": "Sponge holder",
+        "blurb": "Santa sits on the edge of the sink with his legs dangling and holds your scrub sponge so it can dry. Red, white and black with a gold sack.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/santa-sponge-holder-1.jpg",
+          "/assets/img/shop/santa-sponge-holder-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "angel-trio",
+        "name": "Angel Trio",
+        "category": "christmas",
+        "type": "Figurines",
+        "blurb": "Three slim angels in shimmering charcoal with gold wings: one with a heart, one with a halo, one with a star.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/angel-trio-1.jpg",
+          "/assets/img/shop/angel-trio-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "christmas-door-corner",
+        "name": "Merry Christmas Door Corner",
+        "category": "christmas",
+        "type": "Door decor",
+        "blurb": "A black-and-white winter scene that sits on the corner of a door frame: cabin, Santa's sleigh, snowman, reindeer and baubles.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/christmas-door-corner-1.jpg",
+          "/assets/img/shop/christmas-door-corner-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "ornament-trinket-box",
+        "name": "Ornament Trinket Box",
+        "category": "christmas",
+        "type": "Trinket box",
+        "blurb": "A silver bauble with holly and star relief that opens into a little box for jewelry, a gift card or a note.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/ornament-trinket-box-1.jpg",
+          "/assets/img/shop/ornament-trinket-box-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "ornament-trinket-box-named",
+        "name": "Ornament Trinket Box with Name Star",
+        "category": "christmas",
+        "type": "Trinket box",
+        "blurb": "The silver trinket box with a red star name tag. Tell Gene the name when you order.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/olivia-star-1.jpg",
+          "/assets/img/shop/olivia-star-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "knight-controller-holder",
+        "name": "Knight Controller Holder",
+        "category": "controller-holders",
+        "type": "Controller holder",
+        "blurb": "An armored knight in copper on a cracked-stone base, holding your controller in his hands.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/knight-controller-holder-1.jpg",
+          "/assets/img/shop/knight-controller-holder-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "hand-controller-holder-purple",
+        "name": "Skeleton Hand Controller Holder, Purple",
+        "category": "controller-holders",
+        "type": "Controller holder",
+        "blurb": "A bony hand in shimmering magenta that holds a game controller upright.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/hand-controller-holder-purple-1.jpg",
+          "/assets/img/shop/hand-controller-holder-purple-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "hand-controller-holder-blue",
+        "name": "Skeleton Hand Controller Holder, Blue",
+        "category": "controller-holders",
+        "type": "Controller holder",
+        "blurb": "The skeleton hand controller holder in shimmering blue.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/hand-controller-holder-blue-1.jpg",
+          "/assets/img/shop/hand-controller-holder-blue-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "frog-wine-holder",
+        "name": "Frog Wine Holder",
+        "category": "kitchen",
+        "type": "Wine holder",
+        "blurb": "A frog lounging on its back with its legs up, holding a bottle of wine. Green and copper camo with gold eyes.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/frog-wine-holder-1.jpg",
+          "/assets/img/shop/frog-wine-holder-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "fox-figures",
+        "name": "Fox Figures",
+        "category": "figures",
+        "type": "Figures",
+        "blurb": "A big fox and a little fox in striped sweaters, made from a child's drawing. Sold as a pair.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/fox-figures-1.jpg",
+          "/assets/img/shop/fox-figures-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "mech-dragon",
+        "name": "Mech Dragon",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A steampunk dragon with jointed body and wings in shifting blue, purple and green.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/mech-dragon-1.jpg",
+          "/assets/img/shop/mech-dragon-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "frenchie",
+        "name": "French Bulldog with Swap Head",
+        "category": "flexi",
+        "type": "Articulated dog",
+        "blurb": "A posable French bulldog in sunglasses, with a second big-eyed head to swap in.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/frenchie-1.jpg",
+          "/assets/img/shop/frenchie-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "ankylosaurus",
+        "name": "Ankylosaurus",
+        "category": "flexi",
+        "type": "Articulated dinosaur",
+        "blurb": "A wiggly, posable ankylosaurus in olive green with copper armor.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/ankylosaurus-1.jpg",
+          "/assets/img/shop/ankylosaurus-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "skeleton-dragon-blue",
+        "name": "Skeleton Dragon, Blue",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A cobalt skeleton dragon with white horns, claws and wings. Every joint moves.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/skeleton-dragon-blue-1.jpg",
+          "/assets/img/shop/skeleton-dragon-blue-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "skeleton-dragon-bone",
+        "name": "Skeleton Dragon, Bone",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A bone-colored skeleton dragon with tattered wings. Every joint moves.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/skeleton-dragon-bone-1.jpg",
+          "/assets/img/shop/skeleton-dragon-bone-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "skeleton-dog",
+        "name": "Skeleton Dog",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored dog skeleton.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/skeleton-dog-1.jpg",
+          "/assets/img/shop/skeleton-dog-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "skeleton-cat",
+        "name": "Skeleton Cat",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored cat skeleton.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/skeleton-cat-1.jpg",
+          "/assets/img/shop/skeleton-cat-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "skeleton-horse",
+        "name": "Skeleton Horse",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored horse skeleton.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/skeleton-horse-1.jpg",
+          "/assets/img/shop/skeleton-horse-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "skeleton-trex",
+        "name": "Skeleton T. rex",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored T. rex skeleton.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/skeleton-trex-1.jpg",
+          "/assets/img/shop/skeleton-trex-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "skeleton-triceratops",
+        "name": "Skeleton Triceratops",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored triceratops skeleton.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/skeleton-triceratops-1.jpg",
+          "/assets/img/shop/skeleton-triceratops-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
+      },
+      {
+        "id": "robot",
+        "name": "Articulated Robot",
+        "category": "flexi",
+        "type": "Articulated robot",
+        "blurb": "A posable robot in shimmering purple, green and blue, with a spiked mace for one hand.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/robot-1.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Gene: set price (cents), then show:true"
       }
     ],
     "pricesConfirmed": true,
@@ -304,8 +618,18 @@
             "link": "/custom.html#busts",
             "title": "Your photo, as a bust",
             "blurb": "Send a photo and Gene models and prints a 6-inch faux-marble bust of you, someone you love, or your pet.",
-            "price_text": "$75 \u00b7 6 in",
-            "image": null
+            "price_text": "$75 · 6 in",
+            "image": "/assets/img/custom/bust-1.jpg"
+          },
+          {
+            "id": "drawings",
+            "label": "Drawings into figures",
+            "link": "/custom.html#drawings",
+            "title": "Your kid's drawing, as a figure",
+            "blurb": "Send a drawing and Gene turns it into a 3D-printed figure in the same colors.",
+            "price_text": "Price by quote",
+            "image": "/assets/img/custom/fox-drawing.jpg",
+            "todo": "Gene: starting price for price_text, e.g. 'from $40'"
           },
           {
             "id": "ornaments",
