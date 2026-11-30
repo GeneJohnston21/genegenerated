@@ -107,8 +107,8 @@ exports.handler = async (event) => {
     params.shipping_options = [{
       shipping_rate_data: {
         type: "fixed_amount",
-        display_name: catalog.shipping.label,
-        fixed_amount: { amount: catalog.shipping.price, currency: catalog.currency },
+        display_name: priced.shipLabel,
+        fixed_amount: { amount: priced.shipping, currency: catalog.currency },
       },
     }];
   }

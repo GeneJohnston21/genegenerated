@@ -126,10 +126,21 @@
     // Table ornaments go home with the customer; everything else ships unless they pick up.
     var canShip = items.some(function (it) { return it.kind !== "table"; });
     var needsShipping = canShip && !pickup;
+    // Shipping: an order pays the rate of its largest piece (shop items carry ship: small|large;
+    // ornaments ship small). shipRate is what shipping would cost; shipping is what is charged.
+    var sizes = (catalog.shipping && catalog.shipping.sizes) || {};
+    var shipSize = items.some(function (it) {
+      if (it.kind !== "shop") return false;
+      var sp = catalog.shop.items.find(function (x) { return x.id === it.id; });
+      return sp && sp.ship === "large";
+    }) ? "large" : "small";
+    var rate = sizes[shipSize] || { label: catalog.shipping.label, price: catalog.shipping.price || 0 };
+    var shipRate = canShip ? rate.price : 0;
+    var shipping = needsShipping ? shipRate : 0;
     // How many more name ornaments until the next bundle kicks in (for a friendly hint).
     var toNextBundle = bundle ? (bundle.size - (eligibleTotal % bundle.size)) % bundle.size : 0;
 
-    return { ok: errors.length === 0 && items.length > 0, errors: errors, items: items, lines: lines, subtotal: subtotal, needsShipping: needsShipping, canShip: canShip, pickup: pickup && canShip, eligibleTotal: eligibleTotal, toNextBundle: toNextBundle };
+    return { ok: errors.length === 0 && items.length > 0, errors: errors, items: items, lines: lines, subtotal: subtotal, needsShipping: needsShipping, canShip: canShip, shipping: shipping, shipRate: shipRate, shipLabel: rate.label, shipSize: shipSize, pickup: pickup && canShip, eligibleTotal: eligibleTotal, toNextBundle: toNextBundle };
   }
 
   function money(cents) {

@@ -29,13 +29,23 @@
     "price": 500
   },
   "shipping": {
-    "label": "Flat-rate US shipping",
-    "price": 600,
+    "label": "US shipping",
+    "sizes": {
+      "small": {
+        "label": "Small-parcel US shipping",
+        "price": 600
+      },
+      "large": {
+        "label": "Boxed US shipping",
+        "price": 1200
+      }
+    },
     "countries": [
       "US"
     ],
     "estimate": "Ships in about 5 business days",
-    "confirmed": false
+    "confirmed": true,
+    "_readme": "Each shop item has ship: small (padded mailer) or large (box). An order pays the rate of its largest piece. Ornaments ship small."
   },
   "pickup": {
     "label": "Local pickup",
@@ -103,7 +113,8 @@
           "/assets/img/shop/knight-controller-holder-1.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "large"
       },
       {
         "id": "hand-controller-holder",
@@ -131,7 +142,8 @@
               "label": "Blue"
             }
           ]
-        }
+        },
+        "ship": "large"
       },
       {
         "id": "fox-figures",
@@ -146,7 +158,8 @@
         ],
         "show": false,
         "available": true,
-        "todo": "Not for sale: custom example only (custom.html#drawings)"
+        "todo": "Not for sale: custom example only (custom.html#drawings)",
+        "ship": "small"
       },
       {
         "id": "mech-dragon",
@@ -160,7 +173,8 @@
           "/assets/img/shop/mech-dragon-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "large"
       },
       {
         "id": "frenchie",
@@ -174,7 +188,8 @@
           "/assets/img/shop/frenchie-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "large"
       },
       {
         "id": "ankylosaurus",
@@ -188,7 +203,8 @@
           "/assets/img/shop/ankylosaurus-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "small"
       },
       {
         "id": "skeleton-dragon-blue",
@@ -202,7 +218,8 @@
           "/assets/img/shop/skeleton-dragon-blue-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "large"
       },
       {
         "id": "skeleton-dragon-bone",
@@ -216,7 +233,8 @@
           "/assets/img/shop/skeleton-dragon-bone-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "small"
       },
       {
         "id": "skeleton-dog",
@@ -230,7 +248,8 @@
           "/assets/img/shop/skeleton-dog-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "small"
       },
       {
         "id": "skeleton-cat",
@@ -244,7 +263,8 @@
           "/assets/img/shop/skeleton-cat-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "small"
       },
       {
         "id": "skeleton-horse",
@@ -258,7 +278,8 @@
           "/assets/img/shop/skeleton-horse-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "small"
       },
       {
         "id": "skeleton-trex",
@@ -272,7 +293,8 @@
           "/assets/img/shop/skeleton-trex-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "small"
       },
       {
         "id": "skeleton-triceratops",
@@ -286,7 +308,8 @@
           "/assets/img/shop/skeleton-triceratops-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "small"
       },
       {
         "id": "robot",
@@ -299,7 +322,8 @@
           "/assets/img/shop/robot-1.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "small"
       },
       {
         "id": "frog-wine-holder",
@@ -316,7 +340,8 @@
         ],
         "show": true,
         "available": true,
-        "askOnly": true
+        "askOnly": true,
+        "ship": "large"
       },
       {
         "id": "elf-sleigh-set",
@@ -331,7 +356,8 @@
           "/assets/img/shop/elf-sleigh-1.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "large"
       },
       {
         "id": "elf-roll-holder",
@@ -346,7 +372,8 @@
         ],
         "show": false,
         "available": true,
-        "_note": "Replaced by elf-sleigh-set (13 Nov 2026). Keep the id retired."
+        "_note": "Replaced by elf-sleigh-set (13 Nov 2026). Keep the id retired.",
+        "ship": "large"
       },
       {
         "id": "elf-sleigh",
@@ -360,7 +387,8 @@
         ],
         "show": false,
         "available": true,
-        "_note": "Replaced by elf-sleigh-set (13 Nov 2026). Keep the id retired."
+        "_note": "Replaced by elf-sleigh-set (13 Nov 2026). Keep the id retired.",
+        "ship": "large"
       },
       {
         "id": "reindeer-wine-holder",
@@ -374,7 +402,8 @@
           "/assets/img/shop/reindeer-wine-holder-1.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "large"
       },
       {
         "id": "santa-bowl",
@@ -388,7 +417,8 @@
           "/assets/img/shop/santa-bowl-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "large"
       },
       {
         "id": "elf-legs-bowl",
@@ -402,7 +432,8 @@
           "/assets/img/shop/elf-legs-bowl-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "large"
       },
       {
         "id": "merry-tree-sign",
@@ -415,7 +446,8 @@
           "/assets/img/shop/merry-tree-sign-1.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "small"
       },
       {
         "id": "holiday-hand-wine-holder",
@@ -432,7 +464,8 @@
         ],
         "show": true,
         "available": true,
-        "_note": "Gene holds a commercial licence for the model from its maker (13 Nov 2026). Never name or tag it after any film or book character."
+        "_note": "Gene holds a commercial licence for the model from its maker (13 Nov 2026). Never name or tag it after any film or book character.",
+        "ship": "large"
       },
       {
         "id": "santa-sponge-holder",
@@ -446,7 +479,8 @@
           "/assets/img/shop/santa-sponge-holder-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "large"
       },
       {
         "id": "angel-trio",
@@ -460,7 +494,8 @@
           "/assets/img/shop/angel-trio-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "large"
       },
       {
         "id": "christmas-door-corner",
@@ -474,7 +509,8 @@
           "/assets/img/shop/christmas-door-corner-2.jpg"
         ],
         "show": true,
-        "available": true
+        "available": true,
+        "ship": "small"
       },
       {
         "id": "ornament-trinket-box",
@@ -489,7 +525,8 @@
         ],
         "show": true,
         "available": true,
-        "todo": "Gene: photo of it open, full of candy, lid beside it -> make that images[0]"
+        "todo": "Gene: photo of it open, full of candy, lid beside it -> make that images[0]",
+        "ship": "large"
       },
       {
         "id": "name-star",
@@ -507,7 +544,8 @@
         "personalize": {
           "label": "Name on the star",
           "max": 12
-        }
+        },
+        "ship": "small"
       }
     ],
     "pricesConfirmed": true,

@@ -32,17 +32,17 @@ export function mountCart(root, { catalog, stock }, source) {
     if (bundle && priced.eligibleTotal > 0 && priced.toNextBundle > 0) {
       h += `<p class="hint">Add ${priced.toNextBundle} more name ornament${priced.toNextBundle > 1 ? "s" : ""} to get ${bundle.size} for ${money(bundle.price)}.</p>`;
     }
-    const ship = priced.needsShipping ? catalog.shipping.price : 0;
+    const ship = priced.shipping;
     if (priced.canShip) {
       const pu = catalog.pickup || {};
       h += `<fieldset class="fulfil"><legend>How do you want it?</legend>
-        <label><input type="radio" name="fulfil-${source}" value="ship" ${how === "ship" ? "checked" : ""}> <span><b>Ship it</b> · ${money(catalog.shipping.price)}<small>${esc(catalog.shipping.estimate)}. US only.</small></span></label>
+        <label><input type="radio" name="fulfil-${source}" value="ship" ${how === "ship" ? "checked" : ""}> <span><b>Ship it</b> · ${money(priced.shipRate)}<small>${esc(catalog.shipping.estimate)}. US only.</small></span></label>
         <label><input type="radio" name="fulfil-${source}" value="pickup" ${how === "pickup" ? "checked" : ""}> <span><b>Local pickup</b> · free<small>${esc(pu.note || "Gene will text you to set a time.")}</small></span></label>
       </fieldset>`;
     }
     h += `<div class="sum"><div><span>Items</span><span>${money(priced.subtotal)}</span></div>`;
     h += priced.needsShipping
-      ? `<div><span>${esc(catalog.shipping.label)}</span><span>${money(ship)}</span></div>`
+      ? `<div><span>${esc(priced.shipLabel)}</span><span>${money(ship)}</span></div>`
       : `<div><span>${priced.pickup ? "Local pickup" : "Shipping"}</span><span>${priced.pickup ? "Free" : "None, it's in your hands"}</span></div>`;
     h += `<div class="grand"><span>Total</span><span>${money(priced.subtotal + ship)}</span></div></div>`;
     h += `<p class="error" role="alert" data-co-error hidden></p>`;

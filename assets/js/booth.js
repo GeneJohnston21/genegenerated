@@ -65,7 +65,7 @@ async function main() {
     const items = cart();
     const n = items.reduce((a, x) => a + x.qty, 0);
     const pr = P.priceCart(items, catalog, stock);
-    const total = pr.subtotal + (pr.needsShipping ? catalog.shipping.price : 0);
+    const total = pr.subtotal + pr.shipping;
     openBtn.disabled = n === 0;
     what.innerHTML = n ? `${n} ornament${n > 1 ? "s" : ""} · ${P.money(total)}<small>${pr.needsShipping ? "Includes shipping" : "Take it home today"}</small>` : `Cart is empty<small>Pick an ornament to start</small>`;
   }

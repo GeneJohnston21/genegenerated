@@ -21,7 +21,8 @@ async function main() {
   document.querySelectorAll('[data-price="name"]').forEach((el) => (el.textContent = money(name.unit)));
   document.querySelectorAll('[data-price="photo"]').forEach((el) => (el.textContent = money(photo.unit)));
   document.querySelectorAll("[data-bundle]").forEach((el) => (el.textContent = `${name.bundle.size} for ${money(name.bundle.price)}`));
-  document.querySelectorAll("[data-ship-price]").forEach((el) => (el.textContent = money(catalog.shipping.price)));
+  const sz = catalog.shipping.sizes || {};
+  document.querySelectorAll("[data-ship-price]").forEach((el) => (el.textContent = sz.small ? `${money(sz.small.price)} for small pieces, ${money(sz.large.price)} for boxed ones` : money(catalog.shipping.price)));
 
   document.querySelectorAll("[data-draw]").forEach((el) => { el.innerHTML = ornamentSVG(JSON.parse(el.dataset.draw), S); });
 
