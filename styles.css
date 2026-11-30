@@ -309,7 +309,7 @@ dialog.sheet .cart { border-top: 0; padding: 8px 20px calc(24px + env(safe-area-
 .site-footer .wrap { display: grid; gap: 24px; }
 @media (min-width: 760px) { .site-footer .wrap { grid-template-columns: 1.4fr 1fr 1fr; } }
 .site-footer .brand { font-size: 1rem; }
-.site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; align-content: start; }
 .site-footer a { color: var(--mid); text-decoration: none; }
 .site-footer a:hover { color: var(--ink); }
 .site-footer p { max-width: 40ch; margin-top: 10px; }
@@ -321,3 +321,39 @@ dialog.sheet .cart { border-top: 0; padding: 8px 20px calc(24px + env(safe-area-
 .simple .lede { color: var(--mid); max-width: 52ch; }
 .receipt { width: 100%; max-width: 520px; }
 .big-check { width: 44px; height: 44px; display: grid; place-items: center; background: var(--signal); color: #fff; font: 500 1.4rem var(--f-sans); }
+
+/* Tap-to-zoom (product photos) */
+.pp-zoom { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.pp-zoom-hint { position: absolute; right: 12px; bottom: 12px; background: rgb(246 245 241 / .9); padding: 6px 10px; border-radius: 999px; pointer-events: none; }
+@media (hover: hover) { .pp-zoom-hint { opacity: 0; transition: opacity .2s; } .pp-zoom:hover .pp-zoom-hint, .pp-zoom:focus-visible .pp-zoom-hint { opacity: 1; } }
+dialog.zoom { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--paper); color: var(--ink); overflow: hidden; }
+dialog.zoom::backdrop { background: var(--paper); }
+.zoom-stage { position: absolute; inset: 0; display: grid; place-items: center; overflow: hidden; touch-action: none; cursor: zoom-in; user-select: none; -webkit-user-select: none; }
+.zoom-stage.zoomed { cursor: grab; }
+.zoom-stage.zoomed:active { cursor: grabbing; }
+.zoom-stage img { max-width: min(100vw, 100dvh); max-height: 100dvh; width: auto; height: auto; transform-origin: center; will-change: transform; -webkit-user-drag: none; }
+.zoom-bar { position: absolute; left: 0; right: 0; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: calc(10px + env(safe-area-inset-top, 0px)) var(--gutter-r) 10px var(--gutter); pointer-events: none; }
+.zoom-bar > * { pointer-events: auto; }
+.zoom-tip { transition: opacity .6s; } .zoom-tip.fade { opacity: 0; }
+.zoom-btn { width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--ink); color: var(--paper); font: 400 1.6rem/1 var(--f-sans); cursor: pointer; }
+.zoom-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgb(246 245 241 / .9); box-shadow: inset 0 0 0 1px var(--hair); color: var(--ink); font: 400 1.6rem/1 var(--f-sans); cursor: pointer; }
+.zoom-prev { left: max(12px, env(safe-area-inset-left, 0px)); } .zoom-next { right: max(12px, env(safe-area-inset-right, 0px)); }
+@media (max-width: 600px) { .zoom-nav { top: auto; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: none; } }
+
+/* About page */
+.about-hero { padding-block: clamp(48px, 9vw, 120px) clamp(28px, 4vw, 48px); }
+.about-hero h1 { max-width: 14ch; }
+.about-grid { display: grid; gap: 32px; padding-block: clamp(32px, 6vw, 72px); border-top: 1px solid var(--hair); }
+@media (min-width: 860px) { .about-grid { grid-template-columns: 1fr 1.6fr; gap: 64px; } }
+.about-grid .copy { display: grid; gap: 18px; align-content: start; max-width: 62ch; font-size: 1.06rem; }
+.about-grid .copy p { color: var(--ink); }
+.about-figure { margin: 0; display: grid; gap: 10px; align-content: start; }
+.about-figure img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: var(--paper-2); }
+.about-figure .ph { aspect-ratio: 1; display: grid; place-items: center; text-align: center; padding: 24px; box-shadow: inset 0 0 0 1px var(--hair); color: var(--mid); }
+.about-figure figcaption { color: var(--mid); font-size: .86rem; }
+.principles { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid var(--ink); }
+@media (min-width: 760px) { .principles { grid-template-columns: repeat(3, 1fr); } }
+.principles li { padding: 18px 24px 22px 0; display: grid; gap: 6px; align-content: start; border-bottom: 1px solid var(--hair); }
+@media (min-width: 760px) { .principles li { border-bottom: 0; } }
+.principles h3 { font-size: 1.05rem; }
+.principles p { color: var(--mid); font-size: .95rem; }

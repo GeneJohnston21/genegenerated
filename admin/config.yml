@@ -110,3 +110,21 @@ collections:
           - { label: "Hourly rate ($ per print hour)", name: hourlyRate, widget: number, value_type: float, min: 0, step: 0.5 }
           - { label: "Minimum price ($)", name: minimum, widget: number, value_type: float, min: 0, step: 1 }
           - { label: "Round the hourly part up to the next ($)", name: roundUpTo, widget: number, value_type: float, min: 1, step: 1 }
+      - name: about
+        label: About page
+        file: data/about.json
+        description: The text and photo on genegenerated.com/about.html.
+        fields:
+          - { label: "Page name (small label)", name: title, widget: string, default: About }
+          - { label: Headline, name: headline, widget: string }
+          - { label: "Intro (one or two sentences)", name: intro, widget: text }
+          - { label: "Story", name: story, widget: text, hint: "Leave a blank line between paragraphs. A paragraph starting with TODO shows as a yellow reminder." }
+          - { label: Photo, name: photo, widget: image, required: false, media_folder: /assets/img/about, public_folder: /assets/img/about, hint: "A photo of you at the printer or your workbench works best." }
+          - { label: "Photo caption", name: photoCaption, widget: string, required: false }
+          - label: "How Gene works (3 short points)"
+            name: principles
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Text, name: text, widget: text }

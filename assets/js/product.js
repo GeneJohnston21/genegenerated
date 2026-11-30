@@ -1,6 +1,7 @@
 // Product page: photo switching, add to cart, cart count. The page itself is built from the
 // catalog by tools/build-pages.mjs; here we re-check the live catalog before selling.
 import { loadData, cart, addToCart } from "./shop.js";
+import { initZoom } from "./zoom.js";
 
 function updateCount() {
   const n = cart().reduce((a, x) => a + (x.qty || 0), 0);
@@ -11,8 +12,11 @@ async function main() {
   updateCount();
   window.addEventListener("cart:change", updateCount);
   const main = document.querySelector("[data-main]");
-  document.querySelectorAll("[data-thumb]").forEach((b) => b.addEventListener("click", () => {
+  const zoomBtn = document.querySelector("[data-main-zoom]");
+  initZoom();
+  document.querySelectorAll("[data-thumb]").forEach((b, i) => b.addEventListener("click", () => {
     main.src = b.dataset.thumb;
+    if (zoomBtn) { zoomBtn.dataset.zoomIndex = i; zoomBtn.dataset.zoomSrc = b.dataset.thumb; }
     document.querySelectorAll("[data-thumb]").forEach((t) => t.setAttribute("aria-pressed", String(t === b)));
   }));
 

@@ -1,6 +1,7 @@
 // Prepares product photos uploaded through /admin: fixes phone rotation, makes them square
 // (padding with the photo's own background color, so nothing gets cropped off), 1000 x 1000,
-// and a light JPEG. Photos that are already 1000 x 1000 are left alone.
+// and a light JPEG. Photos that are already 1000 x 1000 are left alone. Photos uploaded large
+// (1600px or more) also get a 2000 x 2000 "name-zoom.jpg" copy for the tap-to-zoom viewer.
 // Runs on every Netlify deploy before build-catalog.mjs; the fixed files exist only in that
 // deploy, so the originals in the repo are never changed.
 import fs from "node:fs";
@@ -33,9 +34,13 @@ for (const rel of wanted) {
     const { data } = await img.clone().resize(8, 8, { fit: "fill" }).raw().toBuffer({ resolveWithObject: true });
     const ch = data.length / 64;                                        // corner pixel = backdrop color
     const bg = { r: data[0], g: data[1], b: data[2] };
-    const out = await img.resize(SIZE, SIZE, { fit: "contain", background: bg }).flatten({ background: bg })
-      .jpeg({ quality: 80, mozjpeg: true, progressive: true }).toBuffer();
     if (ch < 3) continue;
+    const square = (n, q) => img.clone().resize(n, n, { fit: "contain", background: bg }).flatten({ background: bg })
+      .jpeg({ quality: q, mozjpeg: true, progressive: true }).toBuffer();
+    if (Math.max(meta.width, meta.height) >= 1600) {
+      fs.writeFileSync(file.replace(/\.(jpe?g|png|webp)$/i, "-zoom.jpg"), await square(2000, 78));
+    }
+    const out = await square(SIZE, 80);
     // Keep the .jpg/.jpeg/.png name the product file points to; browsers read the JPEG either way.
     fs.writeFileSync(file, out);
     done++;
