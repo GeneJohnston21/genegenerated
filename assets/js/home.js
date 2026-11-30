@@ -43,7 +43,11 @@ async function main() {
       .filter((d) => d.subs.length);
     const subOf = {}; depts.forEach((d) => d.subs.forEach((s) => (subOf[s.id] = { sub: s, dept: d })));
     const deptCount = (d) => d.subs.reduce((a, s) => a + count(s.id), 0);
-    const offers = depts.flatMap((d) => d.subs.filter((s) => s.offer));
+    // The homepage tells the custom story in its case studies, so the grid can leave offer
+    // departments out of the chips and show only the offers named in data-offers.
+    const keepOffers = grid.dataset.offers != null ? grid.dataset.offers.split(",").filter(Boolean) : null;
+    const offers = depts.flatMap((d) => d.subs.filter((s) => s.offer)).filter((o) => !keepOffers || keepOffers.includes(o.id));
+    if (keepOffers) for (let i = depts.length - 1; i >= 0; i--) if (depts[i].offers) depts.splice(i, 1);
 
     const card = (x) => {
       const where = subOf[x.category];
@@ -110,10 +114,10 @@ async function main() {
       } else { subChips.hidden = true; subChips.innerHTML = ""; }
 
       let show, links;
-      if (current === "all") { show = items; links = offers; }
+      if (current === "all") { show = items; links = keepOffers ? [] : offers; }
       else if (subOf[current]) { const s = subOf[current].sub; show = s.offer ? [] : items.filter((x) => x.category === current); links = s.offer ? [s] : []; }
       else { const ids = dept.subs.map((s) => s.id); show = items.filter((x) => ids.includes(x.category)); links = dept.subs.filter((s) => s.offer); }
-      grid.innerHTML = links.map(linkCard).join("") + show.map(card).join("");
+      grid.innerHTML = links.map(linkCard).join("") + show.map(card).join("") + (keepOffers && current === "all" ? offers.map(linkCard).join("") : "");
     };
     render();
 
@@ -153,44 +157,6 @@ async function main() {
     }).join("");
   }
 
-  // Hero: flat drawing first (instant), then the 3D model once it's ready.
-  const stage = document.getElementById("hero-stage");
-  const flat = stage.querySelector(".orn2d");
-  let current = { kind: "name", text: "Emma", year: "2026", shape: "bauble", scheme: "classic" };
-  const drawFlat = () => (flat.innerHTML = ornamentSVG(current, S));
-  drawFlat();
-  stage.style.setProperty("--glow", S[current.scheme].body + "66");
-
-  let viewer = null;
-  const demos = [
-    { text: "Emma", shape: "bauble", scheme: "classic" },
-    { text: "Grandpa", shape: "star", scheme: "cobalt" },
-    { text: "Baby's First", shape: "bauble", scheme: "emerald" },
-    { text: "Rosie", shape: "bauble", scheme: "snow" },
-  ];
-  const holder = document.querySelector("[data-demo-names]");
-  if (holder) {
-    holder.innerHTML = demos.map((d, i) => `<button type="button" class="link-btn" data-demo="${i}">${d.text}</button>`).join(" · ");
-    holder.addEventListener("click", (e) => {
-      const b = e.target.closest("[data-demo]"); if (!b) return;
-      current = { ...current, ...demos[+b.dataset.demo] };
-      stage.style.setProperty("--glow", S[current.scheme].body + "66");
-      drawFlat();
-      viewer?.update(current);
-    });
-  }
-
-  const load3D = async () => {
-    try {
-      const { createOrnamentViewer } = await import("./ornament3d.js");
-      viewer = await createOrnamentViewer(stage, current, S);
-      if (viewer) {
-        stage.classList.add("is-3d");
-        stage.addEventListener("orn:interacted", () => stage.classList.add("touched"), { once: true });
-      }
-    } catch (err) { console.warn("3D preview unavailable", err); }
-  };
-  if ("requestIdleCallback" in window) requestIdleCallback(load3D, { timeout: 1500 }); else setTimeout(load3D, 300);
 }
 
 main().catch((err) => console.error(err));

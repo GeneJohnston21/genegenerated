@@ -92,6 +92,233 @@
     "_readme": "Ready-made pieces sold on the homepage. Prices in cents; Gene set the current ones on 13 Nov 2026 (shop.pricesConfirmed). Live checkout for a shop-only cart also needs shipping.confirmed. Departments hold subcategories; each item's category is a subcategory id and type is a short label (Wine holder, Candy bowl). A department or subcategory only appears on the site once something visible is in it, so it is safe to list ones not stocked yet. A department with offers (Custom work) shows each offer as a card linking to its page; price_text overrides the price line (null = ornament 'from' price). show:false hides a piece; available:false shows it sold out. ids are never reused. Optional per item: options {label, choices[{id,label}]} adds a required choice (e.g. color); personalize {label, max} adds a required text box (e.g. a name); askOnly:true shows the piece with an 'Ask Gene' button instead of a price and cart.",
     "items": [
       {
+        "id": "knight-controller-holder",
+        "name": "Knight Controller Holder",
+        "category": "controller-holders",
+        "type": "Controller holder",
+        "blurb": "An armored knight in copper on a cracked-stone base, holding your controller in his hands.",
+        "price": 3500,
+        "images": [
+          "/assets/img/shop/knight-controller-holder-2.jpg",
+          "/assets/img/shop/knight-controller-holder-1.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "hand-controller-holder",
+        "name": "Skeleton Hand Controller Holder",
+        "category": "controller-holders",
+        "type": "Controller holder",
+        "blurb": "A bony hand in shimmering silk plastic that holds a game controller upright. Shown in purple; also comes in blue.",
+        "price": 2000,
+        "images": [
+          "/assets/img/shop/hand-controller-holder-purple-1.jpg",
+          "/assets/img/shop/hand-controller-holder-purple-2.jpg",
+          "/assets/img/shop/hand-controller-holder-blue-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "options": {
+          "label": "Color",
+          "choices": [
+            {
+              "id": "purple",
+              "label": "Purple"
+            },
+            {
+              "id": "blue",
+              "label": "Blue"
+            }
+          ]
+        }
+      },
+      {
+        "id": "fox-figures",
+        "name": "Fox Figures",
+        "category": "figures",
+        "type": "Figures",
+        "blurb": "A big fox and a little fox in striped sweaters, made from a child's drawing. Sold as a pair.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/fox-figures-1.jpg",
+          "/assets/img/shop/fox-figures-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "todo": "Not for sale: custom example only (custom.html#drawings)"
+      },
+      {
+        "id": "mech-dragon",
+        "name": "Mech Dragon",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A steampunk dragon with jointed body and wings in shifting blue, purple and green.",
+        "price": 2000,
+        "images": [
+          "/assets/img/shop/mech-dragon-1.jpg",
+          "/assets/img/shop/mech-dragon-2.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "frenchie",
+        "name": "French Bulldog with Swap Head",
+        "category": "flexi",
+        "type": "Articulated dog",
+        "blurb": "A posable French bulldog in sunglasses, with a second big-eyed head to swap in.",
+        "price": 2500,
+        "images": [
+          "/assets/img/shop/frenchie-1.jpg",
+          "/assets/img/shop/frenchie-2.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "ankylosaurus",
+        "name": "Ankylosaurus",
+        "category": "flexi",
+        "type": "Articulated dinosaur",
+        "blurb": "A wiggly, posable ankylosaurus in olive green with copper armor.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/ankylosaurus-1.jpg",
+          "/assets/img/shop/ankylosaurus-2.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "skeleton-dragon-blue",
+        "name": "Skeleton Dragon, Blue",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A cobalt skeleton dragon with white horns, claws and wings. Every joint moves.",
+        "price": 2000,
+        "images": [
+          "/assets/img/shop/skeleton-dragon-blue-1.jpg",
+          "/assets/img/shop/skeleton-dragon-blue-2.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "skeleton-dragon-bone",
+        "name": "Skeleton Dragon, Bone",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A bone-colored skeleton dragon with tattered wings. Every joint moves.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-dragon-bone-1.jpg",
+          "/assets/img/shop/skeleton-dragon-bone-2.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "skeleton-dog",
+        "name": "Skeleton Dog",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored dog skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-dog-1.jpg",
+          "/assets/img/shop/skeleton-dog-2.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "skeleton-cat",
+        "name": "Skeleton Cat",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored cat skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-cat-1.jpg",
+          "/assets/img/shop/skeleton-cat-2.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "skeleton-horse",
+        "name": "Skeleton Horse",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored horse skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-horse-1.jpg",
+          "/assets/img/shop/skeleton-horse-2.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "skeleton-trex",
+        "name": "Skeleton T. rex",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored T. rex skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-trex-1.jpg",
+          "/assets/img/shop/skeleton-trex-2.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "skeleton-triceratops",
+        "name": "Skeleton Triceratops",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored triceratops skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-triceratops-1.jpg",
+          "/assets/img/shop/skeleton-triceratops-2.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "robot",
+        "name": "Articulated Robot",
+        "category": "flexi",
+        "type": "Articulated robot",
+        "blurb": "A posable robot in shimmering purple, green and blue, with a spiked mace for one hand.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/robot-1.jpg"
+        ],
+        "show": true,
+        "available": true
+      },
+      {
+        "id": "frog-wine-holder",
+        "name": "Frog Wine Holder",
+        "category": "kitchen",
+        "type": "Wine holder",
+        "blurb": "A frog lounging on its back with its legs up, holding a bottle of wine. Green and copper camo with gold eyes. A big print, about 50 hours, so it's made to order: ask Gene for a quote.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/frog-wine-holder-bottle-1.jpg",
+          "/assets/img/shop/frog-wine-holder-bottle-2.jpg",
+          "/assets/img/shop/frog-wine-holder-1.jpg",
+          "/assets/img/shop/frog-wine-holder-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "askOnly": true
+      },
+      {
         "id": "elf-sleigh-set",
         "name": "Elf & Sleigh Roll Holder Set",
         "category": "christmas",
@@ -281,233 +508,6 @@
           "label": "Name on the star",
           "max": 12
         }
-      },
-      {
-        "id": "knight-controller-holder",
-        "name": "Knight Controller Holder",
-        "category": "controller-holders",
-        "type": "Controller holder",
-        "blurb": "An armored knight in copper on a cracked-stone base, holding your controller in his hands.",
-        "price": 3500,
-        "images": [
-          "/assets/img/shop/knight-controller-holder-2.jpg",
-          "/assets/img/shop/knight-controller-holder-1.jpg"
-        ],
-        "show": true,
-        "available": true
-      },
-      {
-        "id": "hand-controller-holder",
-        "name": "Skeleton Hand Controller Holder",
-        "category": "controller-holders",
-        "type": "Controller holder",
-        "blurb": "A bony hand in shimmering silk plastic that holds a game controller upright. Shown in purple; also comes in blue.",
-        "price": 2000,
-        "images": [
-          "/assets/img/shop/hand-controller-holder-purple-1.jpg",
-          "/assets/img/shop/hand-controller-holder-purple-2.jpg",
-          "/assets/img/shop/hand-controller-holder-blue-1.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "options": {
-          "label": "Color",
-          "choices": [
-            {
-              "id": "purple",
-              "label": "Purple"
-            },
-            {
-              "id": "blue",
-              "label": "Blue"
-            }
-          ]
-        }
-      },
-      {
-        "id": "frog-wine-holder",
-        "name": "Frog Wine Holder",
-        "category": "kitchen",
-        "type": "Wine holder",
-        "blurb": "A frog lounging on its back with its legs up, holding a bottle of wine. Green and copper camo with gold eyes. A big print, about 50 hours, so it's made to order: ask Gene for a quote.",
-        "price": null,
-        "images": [
-          "/assets/img/shop/frog-wine-holder-bottle-1.jpg",
-          "/assets/img/shop/frog-wine-holder-bottle-2.jpg",
-          "/assets/img/shop/frog-wine-holder-1.jpg",
-          "/assets/img/shop/frog-wine-holder-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "askOnly": true
-      },
-      {
-        "id": "fox-figures",
-        "name": "Fox Figures",
-        "category": "figures",
-        "type": "Figures",
-        "blurb": "A big fox and a little fox in striped sweaters, made from a child's drawing. Sold as a pair.",
-        "price": null,
-        "images": [
-          "/assets/img/shop/fox-figures-1.jpg",
-          "/assets/img/shop/fox-figures-2.jpg"
-        ],
-        "show": false,
-        "available": true,
-        "todo": "Not for sale: custom example only (custom.html#drawings)"
-      },
-      {
-        "id": "mech-dragon",
-        "name": "Mech Dragon",
-        "category": "flexi",
-        "type": "Articulated dragon",
-        "blurb": "A steampunk dragon with jointed body and wings in shifting blue, purple and green.",
-        "price": 2000,
-        "images": [
-          "/assets/img/shop/mech-dragon-1.jpg",
-          "/assets/img/shop/mech-dragon-2.jpg"
-        ],
-        "show": true,
-        "available": true
-      },
-      {
-        "id": "frenchie",
-        "name": "French Bulldog with Swap Head",
-        "category": "flexi",
-        "type": "Articulated dog",
-        "blurb": "A posable French bulldog in sunglasses, with a second big-eyed head to swap in.",
-        "price": 2500,
-        "images": [
-          "/assets/img/shop/frenchie-1.jpg",
-          "/assets/img/shop/frenchie-2.jpg"
-        ],
-        "show": true,
-        "available": true
-      },
-      {
-        "id": "ankylosaurus",
-        "name": "Ankylosaurus",
-        "category": "flexi",
-        "type": "Articulated dinosaur",
-        "blurb": "A wiggly, posable ankylosaurus in olive green with copper armor.",
-        "price": 1500,
-        "images": [
-          "/assets/img/shop/ankylosaurus-1.jpg",
-          "/assets/img/shop/ankylosaurus-2.jpg"
-        ],
-        "show": true,
-        "available": true
-      },
-      {
-        "id": "skeleton-dragon-blue",
-        "name": "Skeleton Dragon, Blue",
-        "category": "flexi",
-        "type": "Articulated dragon",
-        "blurb": "A cobalt skeleton dragon with white horns, claws and wings. Every joint moves.",
-        "price": 2000,
-        "images": [
-          "/assets/img/shop/skeleton-dragon-blue-1.jpg",
-          "/assets/img/shop/skeleton-dragon-blue-2.jpg"
-        ],
-        "show": true,
-        "available": true
-      },
-      {
-        "id": "skeleton-dragon-bone",
-        "name": "Skeleton Dragon, Bone",
-        "category": "flexi",
-        "type": "Articulated dragon",
-        "blurb": "A bone-colored skeleton dragon with tattered wings. Every joint moves.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/skeleton-dragon-bone-1.jpg",
-          "/assets/img/shop/skeleton-dragon-bone-2.jpg"
-        ],
-        "show": true,
-        "available": true
-      },
-      {
-        "id": "skeleton-dog",
-        "name": "Skeleton Dog",
-        "category": "flexi",
-        "type": "Articulated skeleton",
-        "blurb": "A posable bone-colored dog skeleton.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/skeleton-dog-1.jpg",
-          "/assets/img/shop/skeleton-dog-2.jpg"
-        ],
-        "show": true,
-        "available": true
-      },
-      {
-        "id": "skeleton-cat",
-        "name": "Skeleton Cat",
-        "category": "flexi",
-        "type": "Articulated skeleton",
-        "blurb": "A posable bone-colored cat skeleton.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/skeleton-cat-1.jpg",
-          "/assets/img/shop/skeleton-cat-2.jpg"
-        ],
-        "show": true,
-        "available": true
-      },
-      {
-        "id": "skeleton-horse",
-        "name": "Skeleton Horse",
-        "category": "flexi",
-        "type": "Articulated skeleton",
-        "blurb": "A posable bone-colored horse skeleton.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/skeleton-horse-1.jpg",
-          "/assets/img/shop/skeleton-horse-2.jpg"
-        ],
-        "show": true,
-        "available": true
-      },
-      {
-        "id": "skeleton-trex",
-        "name": "Skeleton T. rex",
-        "category": "flexi",
-        "type": "Articulated skeleton",
-        "blurb": "A posable bone-colored T. rex skeleton.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/skeleton-trex-1.jpg",
-          "/assets/img/shop/skeleton-trex-2.jpg"
-        ],
-        "show": true,
-        "available": true
-      },
-      {
-        "id": "skeleton-triceratops",
-        "name": "Skeleton Triceratops",
-        "category": "flexi",
-        "type": "Articulated skeleton",
-        "blurb": "A posable bone-colored triceratops skeleton.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/skeleton-triceratops-1.jpg",
-          "/assets/img/shop/skeleton-triceratops-2.jpg"
-        ],
-        "show": true,
-        "available": true
-      },
-      {
-        "id": "robot",
-        "name": "Articulated Robot",
-        "category": "flexi",
-        "type": "Articulated robot",
-        "blurb": "A posable robot in shimmering purple, green and blue, with a spiked mace for one hand.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/robot-1.jpg"
-        ],
-        "show": true,
-        "available": true
       }
     ],
     "pricesConfirmed": true,
@@ -542,36 +542,6 @@
             "blurb": "Design a name or photo ornament and spin it in 3D before you buy.",
             "price_text": null,
             "image": null
-          }
-        ]
-      },
-      {
-        "id": "holidays",
-        "label": "Holidays",
-        "subs": [
-          {
-            "id": "christmas",
-            "label": "Christmas"
-          },
-          {
-            "id": "halloween",
-            "label": "Halloween"
-          },
-          {
-            "id": "thanksgiving",
-            "label": "Thanksgiving"
-          },
-          {
-            "id": "easter",
-            "label": "Easter"
-          },
-          {
-            "id": "valentines",
-            "label": "Valentine's Day"
-          },
-          {
-            "id": "july-4th",
-            "label": "4th of July"
           }
         ]
       },
@@ -626,6 +596,36 @@
           {
             "id": "organizers",
             "label": "Organizers"
+          }
+        ]
+      },
+      {
+        "id": "holidays",
+        "label": "Holidays",
+        "subs": [
+          {
+            "id": "christmas",
+            "label": "Christmas"
+          },
+          {
+            "id": "halloween",
+            "label": "Halloween"
+          },
+          {
+            "id": "thanksgiving",
+            "label": "Thanksgiving"
+          },
+          {
+            "id": "easter",
+            "label": "Easter"
+          },
+          {
+            "id": "valentines",
+            "label": "Valentine's Day"
+          },
+          {
+            "id": "july-4th",
+            "label": "4th of July"
           }
         ]
       }

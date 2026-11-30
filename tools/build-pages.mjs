@@ -10,7 +10,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://genegenerated.com";
 const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "data/catalog.json"), "utf8"));
 const index = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
-const bulbs = index.slice(index.indexOf('<svg class="bulbs"'), index.indexOf("</svg>", index.indexOf('<svg class="bulbs"')) + 6);
+// The site header and footer come from index.html, so product pages always match the homepage.
+const cut = (open, close) => { const a = index.indexOf(open); return index.slice(a, index.indexOf(close, a) + close.length); };
+const header = cut('<header class="site-header">', "</header>");
+const footer = cut('<footer class="site-footer">', "</footer>");
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const money = (c) => "$" + (c / 100).toFixed(c % 100 ? 2 : 0);
@@ -54,7 +57,7 @@ function page(x) {
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>${esc(x.name)} · Gene Generated</title>
   <meta name="description" content="${esc(x.blurb)}">
-  <meta name="theme-color" content="#0a0f24">
+  <meta name="theme-color" content="#f6f5f1">
   <link rel="canonical" href="${url}">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="${esc(x.name)} · ${priceText(x)}">
@@ -71,22 +74,10 @@ function page(x) {
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    ${bulbs}
-    <div class="wrap nav">
-      <a class="brand" href="/"><span class="brand-bulb" aria-hidden="true"></span>Gene Generated</a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="/#shop">Shop</a></li>
-          <li><a href="/custom.html">Custom</a></li>
-          <li><a class="cart-link" href="/design.html#cart">Cart<span class="cart-count" data-cart-count data-n="0">0</span></a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  ${header}
 
   <main id="main" class="wrap product-page" data-product="${esc(x.id)}">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/#shop">Shop</a>${w.dept ? ` › <a href="/?cat=${esc(w.dept.id)}#shop">${esc(w.dept.label)}</a>` : ""}${w.sub ? ` › <a href="/?cat=${esc(w.sub.id)}#shop">${esc(w.sub.label)}</a>` : ""}</nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/#shop">Collection</a>${w.dept ? ` › <a href="/?cat=${esc(w.dept.id)}#shop">${esc(w.dept.label)}</a>` : ""}${w.sub ? ` › <a href="/?cat=${esc(w.sub.id)}#shop">${esc(w.sub.label)}</a>` : ""}</nav>
     <div class="pp-grid">
       <div class="pp-gallery">
         <img class="pp-main" src="${esc(imgs[0])}" alt="${esc(x.name)}" width="1000" height="1000" data-main>
@@ -111,9 +102,7 @@ function page(x) {
     ${related.length + more.length ? `<section class="pp-related" aria-labelledby="rel-title"><h2 id="rel-title">${related.length ? "More like this" : "More from the shop"}</h2><div class="shop-grid">${related.concat(more).map(card).join("")}</div></section>` : ""}
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap"><span>© 2026 Gene Generated · Designed and printed in-house</span><a href="/booth.html">Booth checkout</a></div>
-  </footer>
+  ${footer}
 </body>
 </html>
 `;
