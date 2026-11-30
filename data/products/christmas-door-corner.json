@@ -1,0 +1,17 @@
+{
+  "name": "Merry Christmas Door Corner",
+  "category": "christmas",
+  "type": "Door decor",
+  "blurb": "A black-and-white winter scene that sits on the corner of a door frame: cabin, Santa's sleigh, snowman, reindeer and baubles.",
+  "images": [
+    "/assets/img/shop/christmas-door-corner-1.jpg",
+    "/assets/img/shop/christmas-door-corner-2.jpg"
+  ],
+  "printHours": 2.5,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "small",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Skeleton Dragon, Blue",
+  "category": "flexi",
+  "type": "Articulated dragon",
+  "blurb": "A cobalt skeleton dragon with white horns, claws and wings. Every joint moves.",
+  "images": [
+    "/assets/img/shop/skeleton-dragon-blue-1.jpg",
+    "/assets/img/shop/skeleton-dragon-blue-2.jpg"
+  ],
+  "printHours": 9,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "large",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

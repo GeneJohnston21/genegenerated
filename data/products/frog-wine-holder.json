@@ -1,0 +1,19 @@
+{
+  "name": "Frog Wine Holder",
+  "category": "kitchen",
+  "type": "Wine holder",
+  "blurb": "A frog lounging on its back with its legs up, holding a bottle of wine. Green and copper camo with gold eyes. A big print, about 50 hours, so it's made to order: ask Gene for a quote.",
+  "images": [
+    "/assets/img/shop/frog-wine-holder-bottle-1.jpg",
+    "/assets/img/shop/frog-wine-holder-bottle-2.jpg",
+    "/assets/img/shop/frog-wine-holder-1.jpg",
+    "/assets/img/shop/frog-wine-holder-2.jpg"
+  ],
+  "printHours": 50,
+  "addOn": 0,
+  "askOnly": true,
+  "ship": "large",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

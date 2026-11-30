@@ -1,0 +1,16 @@
+{
+  "name": "Elf & Sleigh",
+  "category": "christmas",
+  "type": "Roll holder",
+  "blurb": "An elf pushing his sleigh, with a post for the spare roll.",
+  "images": [
+    "/assets/img/shop/elf-sleigh-1.jpg"
+  ],
+  "printHours": null,
+  "addOn": 30,
+  "askOnly": false,
+  "ship": "large",
+  "show": false,
+  "available": true,
+  "added": "2026-11-13"
+}

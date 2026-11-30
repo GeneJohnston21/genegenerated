@@ -1,0 +1,17 @@
+{
+  "name": "Santa Sponge Holder",
+  "category": "christmas",
+  "type": "Sponge holder",
+  "blurb": "Santa sits on the edge of the sink with his legs dangling and holds your scrub sponge so it can dry. Red, white and black with a gold sack.",
+  "images": [
+    "/assets/img/shop/santa-sponge-holder-1.jpg",
+    "/assets/img/shop/santa-sponge-holder-2.jpg"
+  ],
+  "printHours": 6,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "large",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

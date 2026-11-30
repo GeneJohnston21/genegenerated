@@ -1,0 +1,17 @@
+{
+  "name": "Santa Belly Bowl",
+  "category": "christmas",
+  "type": "Candy bowl",
+  "blurb": "Red suit, black belt, gold buckle and little boots. Made for candy or keys.",
+  "images": [
+    "/assets/img/shop/santa-bowl-1.jpg",
+    "/assets/img/shop/santa-bowl-2.jpg"
+  ],
+  "printHours": null,
+  "addOn": 30,
+  "askOnly": false,
+  "ship": "large",
+  "show": true,
+  "available": true,
+  "added": "2026-11-13"
+}

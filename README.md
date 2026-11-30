@@ -99,16 +99,53 @@ Check with `dig +short genegenerated.com` and `dig +short www.genegenerated.com`
 `assets/qr/booth-qr-print.png` is 1800×1800 px and prints sharp at 6 inches. It points to `https://genegenerated.com/booth.html`, so it only works once the domain is live. Test it with your phone camera before printing.
 
 
-## Adding a ready-made product
+## Admin page: adding and editing shop pieces
 
-1. Photos: `python tools/clean_photos.py raw/ cleaned/`, check each one, copy the keepers to
-   `assets/img/shop/<id>-1.jpg`, `-2.jpg` (the second shows on mouse hover).
-2. Add an entry to `shop.items` in `data/catalog.json`: `id` (never reused), `name`, `category`
-   (a subcategory id from `shop.departments`, e.g. `christmas`, `halloween`, `controller-holders`,
-   `fidgets`), `type` (short label like "Candy bowl"), `blurb`, `price` in cents, `images`,
-   `show`, `available`.
-3. Departments and subcategories appear on the site on their own once something visible is in
-   them. To add a new subcategory, add it under its department in `shop.departments`.
+Go to **genegenerated.com/admin**, log in with GitHub, and use **Shop pieces → + Piece**. Fill in
+the form, press **Publish**, and the site rebuilds in a minute or two. The preview on the right shows
+the card and the price as you type.
+
+**Price** = print hours × hourly rate, rounded up to the next $5 (never under the $5 minimum),
+**plus the add-on** you enter for that piece (finishing, hardware, a tricky print). Change the rate,
+minimum or rounding for every piece under **Settings → Pricing rule**.
+Example: 3.2 hours → $6.40 → rounded up to $10, plus a $4 add-on = $14.
+
+Pieces whose print hours weren't recorded (the first batch: elf sets, bowls, reindeer and holiday hand
+wine holders, tree sign) have their whole price in the add-on. Enter the hours and set the add-on to 0
+to switch them to the rule.
+
+**Photos** are squared, resized to 1000 × 1000 and compressed on every deploy, padding with the
+photo's own background so nothing is cut off. Lightbox shots work well. For the cut-out look on the
+plain shop background, run `python tools/clean_photos.py raw/ cleaned/` first and upload the results.
+Use JPG or PNG (iPhone HEIC photos won't process; set the camera to "Most compatible").
+
+**Safety:** a piece with a problem (no photo, no price, unknown category) is left off the site and
+named in Netlify's deploy log, so one bad entry never takes the shop down.
+
+### How it works
+- Each piece is a file in `data/products/<id>.json`; that's what the admin page edits.
+- On deploy, `npm run build` runs: `tools/build-images.mjs` (photos) → `tools/build-catalog.mjs`
+  (writes `shop.items` in `data/catalog.json` with prices) → `tools/build-pages.mjs` (product pages,
+  sitemap) → `tools/build-dist.mjs` (copies the site to `dist/`, which Netlify publishes).
+- The committed `data/catalog.json` and `shop/` pages can lag behind the admin; the deploy always
+  rebuilds them. Run `npm install && npm run build` locally to refresh them.
+- New categories: add the subcategory under its department in `shop.departments` in
+  `data/catalog.json`, and add the same option to the Category list in `admin/config.yml`.
+
+### One-time setup for the login (about 5 minutes)
+1. On GitHub: **Settings → Developer settings → OAuth Apps → New OAuth App**.
+   - Application name: `Gene Generated admin`
+   - Homepage URL: `https://genegenerated.com`
+   - Authorization callback URL: `https://api.netlify.com/auth/done`
+   - Register, then **Generate a new client secret**. Keep the Client ID and secret handy.
+2. On Netlify: **Project configuration → Access & security → OAuth → Install provider** →
+   GitHub → paste the Client ID and secret.
+3. Open `genegenerated.com/admin`, **Login with GitHub**, approve. Only GitHub accounts that can
+   push to `GeneJohnston21/genegenerated` can publish.
+
+### Trying it on your own computer
+`npm install`, then run `npx decap-server` in one terminal and `npx serve .` (or any static server)
+in another, and open `http://localhost:3000/admin/`. Edits save straight to the files.
 
 ## Forms (contact and custom quotes)
 

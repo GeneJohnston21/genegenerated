@@ -1,0 +1,17 @@
+{
+  "name": "Skeleton T. rex",
+  "category": "flexi",
+  "type": "Articulated skeleton",
+  "blurb": "A posable bone-colored T. rex skeleton.",
+  "images": [
+    "/assets/img/shop/skeleton-trex-1.jpg",
+    "/assets/img/shop/skeleton-trex-2.jpg"
+  ],
+  "printHours": 4,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "small",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

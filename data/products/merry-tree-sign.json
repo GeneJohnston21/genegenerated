@@ -1,0 +1,16 @@
+{
+  "name": "Merry Christmas Tree Sign",
+  "category": "christmas",
+  "type": "Sign",
+  "blurb": "Flowing script shaped like a tree, in red and green, topped with a star.",
+  "images": [
+    "/assets/img/shop/merry-tree-sign-1.jpg"
+  ],
+  "printHours": null,
+  "addOn": 15,
+  "askOnly": false,
+  "ship": "small",
+  "show": true,
+  "available": true,
+  "added": "2026-11-13"
+}

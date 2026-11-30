@@ -114,7 +114,8 @@
         ],
         "show": true,
         "available": true,
-        "ship": "large"
+        "ship": "large",
+        "added": "2026-11-29"
       },
       {
         "id": "hand-controller-holder",
@@ -130,6 +131,8 @@
         ],
         "show": true,
         "available": true,
+        "ship": "large",
+        "added": "2026-11-29",
         "options": {
           "label": "Color",
           "choices": [
@@ -142,54 +145,7 @@
               "label": "Blue"
             }
           ]
-        },
-        "ship": "large"
-      },
-      {
-        "id": "fox-figures",
-        "name": "Fox Figures",
-        "category": "figures",
-        "type": "Figures",
-        "blurb": "A big fox and a little fox in striped sweaters, made from a child's drawing. Sold as a pair.",
-        "price": null,
-        "images": [
-          "/assets/img/shop/fox-figures-1.jpg",
-          "/assets/img/shop/fox-figures-2.jpg"
-        ],
-        "show": false,
-        "available": true,
-        "todo": "Not for sale: custom example only (custom.html#drawings)",
-        "ship": "small"
-      },
-      {
-        "id": "mech-dragon",
-        "name": "Mech Dragon",
-        "category": "flexi",
-        "type": "Articulated dragon",
-        "blurb": "A steampunk dragon with jointed body and wings in shifting blue, purple and green.",
-        "price": 2000,
-        "images": [
-          "/assets/img/shop/mech-dragon-1.jpg",
-          "/assets/img/shop/mech-dragon-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "large"
-      },
-      {
-        "id": "frenchie",
-        "name": "French Bulldog with Swap Head",
-        "category": "flexi",
-        "type": "Articulated dog",
-        "blurb": "A posable French bulldog in sunglasses, with a second big-eyed head to swap in.",
-        "price": 2500,
-        "images": [
-          "/assets/img/shop/frenchie-1.jpg",
-          "/assets/img/shop/frenchie-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "large"
+        }
       },
       {
         "id": "ankylosaurus",
@@ -204,52 +160,71 @@
         ],
         "show": true,
         "available": true,
-        "ship": "small"
+        "ship": "small",
+        "added": "2026-11-29"
       },
       {
-        "id": "skeleton-dragon-blue",
-        "name": "Skeleton Dragon, Blue",
+        "id": "robot",
+        "name": "Articulated Robot",
+        "category": "flexi",
+        "type": "Articulated robot",
+        "blurb": "A posable robot in shimmering purple, green and blue, with a spiked mace for one hand.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/robot-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "fox-figures",
+        "name": "Fox Figures",
+        "category": "figures",
+        "type": "Figures",
+        "blurb": "A big fox and a little fox in striped sweaters, made from a child's drawing. Sold as a pair.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/fox-figures-1.jpg",
+          "/assets/img/shop/fox-figures-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "frenchie",
+        "name": "French Bulldog with Swap Head",
+        "category": "flexi",
+        "type": "Articulated dog",
+        "blurb": "A posable French bulldog in sunglasses, with a second big-eyed head to swap in.",
+        "price": 2500,
+        "images": [
+          "/assets/img/shop/frenchie-1.jpg",
+          "/assets/img/shop/frenchie-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "mech-dragon",
+        "name": "Mech Dragon",
         "category": "flexi",
         "type": "Articulated dragon",
-        "blurb": "A cobalt skeleton dragon with white horns, claws and wings. Every joint moves.",
+        "blurb": "A steampunk dragon with jointed body and wings in shifting blue, purple and green.",
         "price": 2000,
         "images": [
-          "/assets/img/shop/skeleton-dragon-blue-1.jpg",
-          "/assets/img/shop/skeleton-dragon-blue-2.jpg"
+          "/assets/img/shop/mech-dragon-1.jpg",
+          "/assets/img/shop/mech-dragon-2.jpg"
         ],
         "show": true,
         "available": true,
-        "ship": "large"
-      },
-      {
-        "id": "skeleton-dragon-bone",
-        "name": "Skeleton Dragon, Bone",
-        "category": "flexi",
-        "type": "Articulated dragon",
-        "blurb": "A bone-colored skeleton dragon with tattered wings. Every joint moves.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/skeleton-dragon-bone-1.jpg",
-          "/assets/img/shop/skeleton-dragon-bone-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "small"
-      },
-      {
-        "id": "skeleton-dog",
-        "name": "Skeleton Dog",
-        "category": "flexi",
-        "type": "Articulated skeleton",
-        "blurb": "A posable bone-colored dog skeleton.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/skeleton-dog-1.jpg",
-          "/assets/img/shop/skeleton-dog-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "small"
+        "ship": "large",
+        "added": "2026-11-29"
       },
       {
         "id": "skeleton-cat",
@@ -264,7 +239,56 @@
         ],
         "show": true,
         "available": true,
-        "ship": "small"
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "skeleton-dog",
+        "name": "Skeleton Dog",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored dog skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-dog-1.jpg",
+          "/assets/img/shop/skeleton-dog-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "skeleton-dragon-blue",
+        "name": "Skeleton Dragon, Blue",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A cobalt skeleton dragon with white horns, claws and wings. Every joint moves.",
+        "price": 2000,
+        "images": [
+          "/assets/img/shop/skeleton-dragon-blue-1.jpg",
+          "/assets/img/shop/skeleton-dragon-blue-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "skeleton-dragon-bone",
+        "name": "Skeleton Dragon, Bone",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A bone-colored skeleton dragon with tattered wings. Every joint moves.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-dragon-bone-1.jpg",
+          "/assets/img/shop/skeleton-dragon-bone-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
       },
       {
         "id": "skeleton-horse",
@@ -279,7 +303,8 @@
         ],
         "show": true,
         "available": true,
-        "ship": "small"
+        "ship": "small",
+        "added": "2026-11-29"
       },
       {
         "id": "skeleton-trex",
@@ -294,7 +319,8 @@
         ],
         "show": true,
         "available": true,
-        "ship": "small"
+        "ship": "small",
+        "added": "2026-11-29"
       },
       {
         "id": "skeleton-triceratops",
@@ -309,21 +335,8 @@
         ],
         "show": true,
         "available": true,
-        "ship": "small"
-      },
-      {
-        "id": "robot",
-        "name": "Articulated Robot",
-        "category": "flexi",
-        "type": "Articulated robot",
-        "blurb": "A posable robot in shimmering purple, green and blue, with a spiked mace for one hand.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/robot-1.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "small"
+        "ship": "small",
+        "added": "2026-11-29"
       },
       {
         "id": "frog-wine-holder",
@@ -340,8 +353,108 @@
         ],
         "show": true,
         "available": true,
-        "askOnly": true,
-        "ship": "large"
+        "ship": "large",
+        "added": "2026-11-29",
+        "askOnly": true
+      },
+      {
+        "id": "angel-trio",
+        "name": "Angel Trio",
+        "category": "christmas",
+        "type": "Figurines",
+        "blurb": "A set of three slim angels in shimmering charcoal with gold wings: one with a heart, one with a halo, one with a star.",
+        "price": 2000,
+        "images": [
+          "/assets/img/shop/angel-trio-1.jpg",
+          "/assets/img/shop/angel-trio-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "christmas-door-corner",
+        "name": "Merry Christmas Door Corner",
+        "category": "christmas",
+        "type": "Door decor",
+        "blurb": "A black-and-white winter scene that sits on the corner of a door frame: cabin, Santa's sleigh, snowman, reindeer and baubles.",
+        "price": 500,
+        "images": [
+          "/assets/img/shop/christmas-door-corner-1.jpg",
+          "/assets/img/shop/christmas-door-corner-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "ornament-trinket-box",
+        "name": "Ornament Trinket Box",
+        "category": "christmas",
+        "type": "Trinket box",
+        "blurb": "A silver bauble with holly and star relief that opens into a little box for jewelry, a gift card or a note.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/ornament-trinket-box-2.jpg",
+          "/assets/img/shop/ornament-trinket-box-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "name-star",
+        "name": "Personalized Name Star",
+        "category": "christmas",
+        "type": "Ornament",
+        "blurb": "A red star with a green border and snowflakes, with any name raised across the front. Hang it on the tree or tie it to a gift. (Trinket box sold separately.)",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/olivia-star-1.jpg",
+          "/assets/img/shop/olivia-star-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29",
+        "personalize": {
+          "label": "Name on the star",
+          "max": 12
+        }
+      },
+      {
+        "id": "santa-sponge-holder",
+        "name": "Santa Sponge Holder",
+        "category": "christmas",
+        "type": "Sponge holder",
+        "blurb": "Santa sits on the edge of the sink with his legs dangling and holds your scrub sponge so it can dry. Red, white and black with a gold sack.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/santa-sponge-holder-1.jpg",
+          "/assets/img/shop/santa-sponge-holder-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "elf-sleigh",
+        "name": "Elf & Sleigh",
+        "category": "christmas",
+        "type": "Roll holder",
+        "blurb": "An elf pushing his sleigh, with a post for the spare roll.",
+        "price": 3000,
+        "images": [
+          "/assets/img/shop/elf-sleigh-1.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-13"
       },
       {
         "id": "elf-sleigh-set",
@@ -357,68 +470,8 @@
         ],
         "show": true,
         "available": true,
-        "ship": "large"
-      },
-      {
-        "id": "elf-roll-holder",
-        "name": "Elf Roll Holder",
-        "category": "christmas",
-        "type": "Roll holder",
-        "blurb": "A little elf hauling the spare roll. The bathroom's favorite holiday guest.",
-        "price": 2500,
-        "images": [
-          "/assets/img/shop/elf-roll-holder-1.jpg",
-          "/assets/img/shop/elf-roll-holder-2.jpg"
-        ],
-        "show": false,
-        "available": true,
-        "_note": "Replaced by elf-sleigh-set (13 Nov 2026). Keep the id retired.",
-        "ship": "large"
-      },
-      {
-        "id": "elf-sleigh",
-        "name": "Elf & Sleigh",
-        "category": "christmas",
-        "type": "Roll holder",
-        "blurb": "An elf pushing his sleigh, with a post for the spare roll.",
-        "price": 3000,
-        "images": [
-          "/assets/img/shop/elf-sleigh-1.jpg"
-        ],
-        "show": false,
-        "available": true,
-        "_note": "Replaced by elf-sleigh-set (13 Nov 2026). Keep the id retired.",
-        "ship": "large"
-      },
-      {
-        "id": "reindeer-wine-holder",
-        "name": "Reindeer Wine Holder",
-        "category": "christmas",
-        "type": "Wine holder",
-        "blurb": "A resting reindeer in metallic silver that cradles a bottle. A hostess gift that stays out all season.",
-        "price": 3000,
-        "images": [
-          "/assets/img/shop/reindeer-wine-holder-bottle.jpg",
-          "/assets/img/shop/reindeer-wine-holder-1.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "large"
-      },
-      {
-        "id": "santa-bowl",
-        "name": "Santa Belly Bowl",
-        "category": "christmas",
-        "type": "Candy bowl",
-        "blurb": "Red suit, black belt, gold buckle and little boots. Made for candy or keys.",
-        "price": 3000,
-        "images": [
-          "/assets/img/shop/santa-bowl-1.jpg",
-          "/assets/img/shop/santa-bowl-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "large"
+        "ship": "large",
+        "added": "2026-11-13"
       },
       {
         "id": "elf-legs-bowl",
@@ -433,21 +486,24 @@
         ],
         "show": true,
         "available": true,
-        "ship": "large"
+        "ship": "large",
+        "added": "2026-11-13"
       },
       {
-        "id": "merry-tree-sign",
-        "name": "Merry Christmas Tree Sign",
+        "id": "elf-roll-holder",
+        "name": "Elf Roll Holder",
         "category": "christmas",
-        "type": "Sign",
-        "blurb": "Flowing script shaped like a tree, in red and green, topped with a star.",
-        "price": 1500,
+        "type": "Roll holder",
+        "blurb": "A little elf hauling the spare roll. The bathroom's favorite holiday guest.",
+        "price": 2500,
         "images": [
-          "/assets/img/shop/merry-tree-sign-1.jpg"
+          "/assets/img/shop/elf-roll-holder-1.jpg",
+          "/assets/img/shop/elf-roll-holder-2.jpg"
         ],
-        "show": true,
+        "show": false,
         "available": true,
-        "ship": "small"
+        "ship": "large",
+        "added": "2026-11-13"
       },
       {
         "id": "holiday-hand-wine-holder",
@@ -464,88 +520,55 @@
         ],
         "show": true,
         "available": true,
-        "_note": "Gene holds a commercial licence for the model from its maker (13 Nov 2026). Never name or tag it after any film or book character.",
-        "ship": "large"
+        "ship": "large",
+        "added": "2026-11-13"
       },
       {
-        "id": "santa-sponge-holder",
-        "name": "Santa Sponge Holder",
+        "id": "merry-tree-sign",
+        "name": "Merry Christmas Tree Sign",
         "category": "christmas",
-        "type": "Sponge holder",
-        "blurb": "Santa sits on the edge of the sink with his legs dangling and holds your scrub sponge so it can dry. Red, white and black with a gold sack.",
+        "type": "Sign",
+        "blurb": "Flowing script shaped like a tree, in red and green, topped with a star.",
         "price": 1500,
         "images": [
-          "/assets/img/shop/santa-sponge-holder-1.jpg",
-          "/assets/img/shop/santa-sponge-holder-2.jpg"
+          "/assets/img/shop/merry-tree-sign-1.jpg"
         ],
         "show": true,
         "available": true,
-        "ship": "large"
+        "ship": "small",
+        "added": "2026-11-13"
       },
       {
-        "id": "angel-trio",
-        "name": "Angel Trio",
+        "id": "reindeer-wine-holder",
+        "name": "Reindeer Wine Holder",
         "category": "christmas",
-        "type": "Figurines",
-        "blurb": "A set of three slim angels in shimmering charcoal with gold wings: one with a heart, one with a halo, one with a star.",
-        "price": 2000,
+        "type": "Wine holder",
+        "blurb": "A resting reindeer in metallic silver that cradles a bottle. A hostess gift that stays out all season.",
+        "price": 3000,
         "images": [
-          "/assets/img/shop/angel-trio-1.jpg",
-          "/assets/img/shop/angel-trio-2.jpg"
+          "/assets/img/shop/reindeer-wine-holder-bottle.jpg",
+          "/assets/img/shop/reindeer-wine-holder-1.jpg"
         ],
         "show": true,
         "available": true,
-        "ship": "large"
+        "ship": "large",
+        "added": "2026-11-13"
       },
       {
-        "id": "christmas-door-corner",
-        "name": "Merry Christmas Door Corner",
+        "id": "santa-bowl",
+        "name": "Santa Belly Bowl",
         "category": "christmas",
-        "type": "Door decor",
-        "blurb": "A black-and-white winter scene that sits on the corner of a door frame: cabin, Santa's sleigh, snowman, reindeer and baubles.",
-        "price": 500,
+        "type": "Candy bowl",
+        "blurb": "Red suit, black belt, gold buckle and little boots. Made for candy or keys.",
+        "price": 3000,
         "images": [
-          "/assets/img/shop/christmas-door-corner-1.jpg",
-          "/assets/img/shop/christmas-door-corner-2.jpg"
+          "/assets/img/shop/santa-bowl-1.jpg",
+          "/assets/img/shop/santa-bowl-2.jpg"
         ],
         "show": true,
         "available": true,
-        "ship": "small"
-      },
-      {
-        "id": "ornament-trinket-box",
-        "name": "Ornament Trinket Box",
-        "category": "christmas",
-        "type": "Trinket box",
-        "blurb": "A silver bauble with holly and star relief that opens into a little box for jewelry, a gift card or a note.",
-        "price": 1500,
-        "images": [
-          "/assets/img/shop/ornament-trinket-box-2.jpg",
-          "/assets/img/shop/ornament-trinket-box-1.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "todo": "Gene: photo of it open, full of candy, lid beside it -> make that images[0]",
-        "ship": "large"
-      },
-      {
-        "id": "name-star",
-        "name": "Personalized Name Star",
-        "category": "christmas",
-        "type": "Ornament",
-        "blurb": "A red star with a green border and snowflakes, with any name raised across the front. Hang it on the tree or tie it to a gift. (Trinket box sold separately.)",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/olivia-star-1.jpg",
-          "/assets/img/shop/olivia-star-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "personalize": {
-          "label": "Name on the star",
-          "max": 12
-        },
-        "ship": "small"
+        "ship": "large",
+        "added": "2026-11-13"
       }
     ],
     "pricesConfirmed": true,
@@ -667,6 +690,7 @@
           }
         ]
       }
-    ]
+    ],
+    "_items": "Generated from data/products/*.json by tools/build-catalog.mjs. Edit pieces in /admin (or those files), not here."
   }
 }

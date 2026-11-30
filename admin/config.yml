@@ -1,0 +1,112 @@
+# Decap CMS: the /admin page Gene uses to add and edit shop pieces.
+# Every "Publish" commits to the main branch on GitHub, and Netlify rebuilds the site.
+# Setup steps (GitHub login) are in the README under "Admin page".
+
+backend:
+  name: github
+  repo: GeneJohnston21/genegenerated
+  branch: main
+  base_url: https://api.netlify.com   # Netlify handles the GitHub login (OAuth provider)
+  commit_messages:
+    create: "Admin: add {{slug}}"
+    update: "Admin: update {{slug}}"
+    delete: "Admin: remove {{slug}}"
+    uploadMedia: "Admin: upload {{path}}"
+    deleteMedia: "Admin: delete {{path}}"
+
+# When testing on your own computer: run `npx decap-server` in the repo, then open
+# http://localhost:8000/admin/ (this setting is ignored on the live site).
+local_backend: true
+
+site_url: https://genegenerated.com
+display_url: https://genegenerated.com
+logo_url: /assets/img/favicon.svg
+media_folder: assets/img/shop
+public_folder: /assets/img/shop
+locale: en
+
+collections:
+  - name: products
+    label: Shop pieces
+    label_singular: Piece
+    description: >
+      Everything in the collection. Add a piece, fill it in, press Publish. The site updates in a minute or two.
+      Price = print hours × hourly rate, rounded up to the next $5 (never under the minimum), plus any add-on.
+    folder: data/products
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{fields.name}}"
+    identifier_field: name
+    summary: "{{name}} · {{category}}{{show | ternary('', ' · hidden')}}"
+    sortable_fields: [name, added, category]
+    view_filters:
+      - { label: On the site, field: show, pattern: true }
+      - { label: Hidden, field: show, pattern: false }
+    view_groups:
+      - { label: Category, field: category }
+    editor:
+      preview: true
+    fields:
+      - { label: Name, name: name, widget: string, hint: "What customers see, e.g. Skeleton Cat. Also becomes the page address; don't change it once a piece has sold." }
+      - label: Category
+        name: category
+        widget: select
+        options:
+          - { label: "Gaming · Controller holders", value: controller-holders }
+          - { label: "Gaming · Headset stands", value: headset-stands }
+          - { label: "Gaming · Game storage", value: game-storage }
+          - { label: "Toys · Fidgets", value: fidgets }
+          - { label: "Toys · Figures", value: figures }
+          - { label: "Toys · Flexi & articulated", value: flexi }
+          - { label: "Home · Kitchen & bar", value: kitchen }
+          - { label: "Home · Decor", value: decor }
+          - { label: "Home · Organizers", value: organizers }
+          - { label: "Holidays · Christmas", value: christmas }
+          - { label: "Holidays · Halloween", value: halloween }
+          - { label: "Holidays · Thanksgiving", value: thanksgiving }
+          - { label: "Holidays · Easter", value: easter }
+          - { label: "Holidays · Valentine's Day", value: valentines }
+          - { label: "Holidays · 4th of July", value: july-4th }
+      - { label: "Short label", name: type, widget: string, required: false, hint: "Shown next to the category, e.g. Wine holder, Articulated dragon." }
+      - { label: Description, name: blurb, widget: text, hint: "One or two sentences: what it is, colors, what it holds." }
+      - label: Photos
+        name: images
+        widget: list
+        summary: "{{fields.image}}"
+        field: { label: Photo, name: image, widget: image, choose_url: false }
+        hint: "First photo is the main one. Lead with the piece in use (holding a bottle, a controller...). Photos are squared and resized automatically."
+      - { label: "Print hours", name: printHours, widget: number, value_type: float, min: 0, step: 0.5, required: false, hint: "Total printer time for one piece. Leave empty only if the whole price is in the add-on." }
+      - { label: "Add-on ($)", name: addOn, widget: number, value_type: float, min: 0, step: 1, default: 0, required: false, hint: "Extra on top of the hourly price: finishing, hardware, a tricky print. Use 0 for none." }
+      - { label: "Made to order (no price, 'Ask Gene' button)", name: askOnly, widget: boolean, default: false, hint: "For big or one-off prints you quote by hand." }
+      - label: Shipping size
+        name: ship
+        widget: select
+        default: small
+        options:
+          - { label: "Small parcel (padded mailer)", value: small }
+          - { label: "Boxed", value: large }
+      - { label: "Show on the site", name: show, widget: boolean, default: true }
+      - { label: "In stock / can be ordered", name: available, widget: boolean, default: true, hint: "Turn off to show it as Sold out." }
+      - { label: "Date added", name: added, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", picker_utc: true, default: "{{now}}", hint: "Newest pieces show first in their department." }
+      - { label: "Customer picks a…", name: optionLabel, widget: string, required: false, hint: "Optional. e.g. Color. Leave empty if there's no choice." }
+      - { label: "Choices", name: optionChoices, widget: list, required: false, hint: "e.g. Purple, Blue. Only used if the line above is filled in." }
+      - { label: "Customer types a… (personalized)", name: personalizeLabel, widget: string, required: false, hint: "Optional. e.g. Name on the star. Adds a required text box." }
+      - { label: "Max letters", name: personalizeMax, widget: number, value_type: int, min: 1, max: 40, default: 12, required: false }
+      - { label: "Product page bullet points", name: details, widget: list, required: false, hint: "Optional. Leave empty for the standard three (printed in-house, no paint to chip, ships in about 5 days)." }
+      - { label: "Private notes", name: notes, widget: text, required: false, hint: "Only you see these (print settings, filament, to-dos)." }
+
+  - name: settings
+    label: Settings
+    editor:
+      preview: false
+    files:
+      - name: pricing
+        label: Pricing rule
+        file: data/pricing.json
+        description: Applies to every shop piece the next time the site publishes.
+        fields:
+          - { label: "Hourly rate ($ per print hour)", name: hourlyRate, widget: number, value_type: float, min: 0, step: 0.5 }
+          - { label: "Minimum price ($)", name: minimum, widget: number, value_type: float, min: 0, step: 1 }
+          - { label: "Round the hourly part up to the next ($)", name: roundUpTo, widget: number, value_type: float, min: 1, step: 1 }

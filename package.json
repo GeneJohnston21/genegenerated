@@ -1,0 +1,13 @@
+{
+  "name": "genegenerated",
+  "private": true,
+  "description": "genegenerated.com. Static site; the build step only prepares photos and generates shop pages.",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build-images.mjs && node tools/build-catalog.mjs && node tools/build-pages.mjs && node tools/build-dist.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.34.5"
+  },
+  "engines": { "node": ">=20" }
+}

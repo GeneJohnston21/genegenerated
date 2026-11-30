@@ -1,11 +1,11 @@
 [build]
-  command = "node tools/build-pages.mjs"
-  publish = "."
+  command = "npm run build"   # photos -> shop catalog -> product pages -> dist/ (see package.json)
+  publish = "dist"
   functions = "netlify/functions"
 
 [functions]
   node_bundler = "esbuild"
-  included_files = ["data/*.json"]
+  included_files = ["data/*.json"]   # reads the catalog built by tools/build-catalog.mjs
 
 [[redirects]]
   from = "/api/checkout"

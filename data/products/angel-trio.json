@@ -1,0 +1,17 @@
+{
+  "name": "Angel Trio",
+  "category": "christmas",
+  "type": "Figurines",
+  "blurb": "A set of three slim angels in shimmering charcoal with gold wings: one with a heart, one with a halo, one with a star.",
+  "images": [
+    "/assets/img/shop/angel-trio-1.jpg",
+    "/assets/img/shop/angel-trio-2.jpg"
+  ],
+  "printHours": 9,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "large",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

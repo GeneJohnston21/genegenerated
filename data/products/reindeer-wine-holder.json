@@ -1,0 +1,17 @@
+{
+  "name": "Reindeer Wine Holder",
+  "category": "christmas",
+  "type": "Wine holder",
+  "blurb": "A resting reindeer in metallic silver that cradles a bottle. A hostess gift that stays out all season.",
+  "images": [
+    "/assets/img/shop/reindeer-wine-holder-bottle.jpg",
+    "/assets/img/shop/reindeer-wine-holder-1.jpg"
+  ],
+  "printHours": null,
+  "addOn": 30,
+  "askOnly": false,
+  "ship": "large",
+  "show": true,
+  "available": true,
+  "added": "2026-11-13"
+}

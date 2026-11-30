@@ -1,0 +1,18 @@
+{
+  "name": "Ornament Trinket Box",
+  "category": "christmas",
+  "type": "Trinket box",
+  "blurb": "A silver bauble with holly and star relief that opens into a little box for jewelry, a gift card or a note.",
+  "images": [
+    "/assets/img/shop/ornament-trinket-box-2.jpg",
+    "/assets/img/shop/ornament-trinket-box-1.jpg"
+  ],
+  "printHours": 7,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "large",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29",
+  "notes": "Gene: photo of it open, full of candy, lid beside it -> make that images[0]"
+}

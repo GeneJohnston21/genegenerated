@@ -1,0 +1,17 @@
+{
+  "name": "Skeleton Dog",
+  "category": "flexi",
+  "type": "Articulated skeleton",
+  "blurb": "A posable bone-colored dog skeleton.",
+  "images": [
+    "/assets/img/shop/skeleton-dog-1.jpg",
+    "/assets/img/shop/skeleton-dog-2.jpg"
+  ],
+  "printHours": 4,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "small",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

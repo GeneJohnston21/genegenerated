@@ -1,0 +1,17 @@
+{
+  "name": "Skeleton Dragon, Bone",
+  "category": "flexi",
+  "type": "Articulated dragon",
+  "blurb": "A bone-colored skeleton dragon with tattered wings. Every joint moves.",
+  "images": [
+    "/assets/img/shop/skeleton-dragon-bone-1.jpg",
+    "/assets/img/shop/skeleton-dragon-bone-2.jpg"
+  ],
+  "printHours": 5,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "small",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "French Bulldog with Swap Head",
+  "category": "flexi",
+  "type": "Articulated dog",
+  "blurb": "A posable French bulldog in sunglasses, with a second big-eyed head to swap in.",
+  "images": [
+    "/assets/img/shop/frenchie-1.jpg",
+    "/assets/img/shop/frenchie-2.jpg"
+  ],
+  "printHours": 12,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "large",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

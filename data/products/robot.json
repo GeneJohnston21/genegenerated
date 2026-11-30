@@ -1,0 +1,16 @@
+{
+  "name": "Articulated Robot",
+  "category": "flexi",
+  "type": "Articulated robot",
+  "blurb": "A posable robot in shimmering purple, green and blue, with a spiked mace for one hand.",
+  "images": [
+    "/assets/img/shop/robot-1.jpg"
+  ],
+  "printHours": 4,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "small",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

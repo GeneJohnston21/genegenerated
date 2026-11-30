@@ -1,0 +1,17 @@
+{
+  "name": "Ankylosaurus",
+  "category": "flexi",
+  "type": "Articulated dinosaur",
+  "blurb": "A wiggly, posable ankylosaurus in olive green with copper armor.",
+  "images": [
+    "/assets/img/shop/ankylosaurus-1.jpg",
+    "/assets/img/shop/ankylosaurus-2.jpg"
+  ],
+  "printHours": 7,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "small",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

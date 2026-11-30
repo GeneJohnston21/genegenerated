@@ -1,0 +1,18 @@
+{
+  "name": "Elf & Sleigh Roll Holder Set",
+  "category": "christmas",
+  "type": "Roll holder",
+  "blurb": "Two for the bathroom: an elf hauling the spare roll, and an elf pushing his sleigh with a post for another. Sold as a set of 2.",
+  "images": [
+    "/assets/img/shop/elf-roll-holder-1.jpg",
+    "/assets/img/shop/elf-roll-holder-2.jpg",
+    "/assets/img/shop/elf-sleigh-1.jpg"
+  ],
+  "printHours": null,
+  "addOn": 30,
+  "askOnly": false,
+  "ship": "large",
+  "show": true,
+  "available": true,
+  "added": "2026-11-13"
+}

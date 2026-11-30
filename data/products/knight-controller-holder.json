@@ -1,0 +1,17 @@
+{
+  "name": "Knight Controller Holder",
+  "category": "controller-holders",
+  "type": "Controller holder",
+  "blurb": "An armored knight in copper on a cracked-stone base, holding your controller in his hands.",
+  "images": [
+    "/assets/img/shop/knight-controller-holder-2.jpg",
+    "/assets/img/shop/knight-controller-holder-1.jpg"
+  ],
+  "printHours": 16,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "large",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}

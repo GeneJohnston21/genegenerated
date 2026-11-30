@@ -1,0 +1,19 @@
+{
+  "name": "Personalized Name Star",
+  "category": "christmas",
+  "type": "Ornament",
+  "blurb": "A red star with a green border and snowflakes, with any name raised across the front. Hang it on the tree or tie it to a gift. (Trinket box sold separately.)",
+  "images": [
+    "/assets/img/shop/olivia-star-1.jpg",
+    "/assets/img/shop/olivia-star-2.jpg"
+  ],
+  "printHours": 3,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "small",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29",
+  "personalizeLabel": "Name on the star",
+  "personalizeMax": 12
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mech Dragon",
+  "category": "flexi",
+  "type": "Articulated dragon",
+  "blurb": "A steampunk dragon with jointed body and wings in shifting blue, purple and green.",
+  "images": [
+    "/assets/img/shop/mech-dragon-1.jpg",
+    "/assets/img/shop/mech-dragon-2.jpg"
+  ],
+  "printHours": 10,
+  "addOn": 0,
+  "askOnly": false,
+  "ship": "large",
+  "show": true,
+  "available": true,
+  "added": "2026-11-29"
+}
