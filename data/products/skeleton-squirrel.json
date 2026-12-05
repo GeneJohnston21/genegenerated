@@ -1,0 +1,17 @@
+{
+  "name": "Skeleton Squirrel",
+  "category": "flexi",
+  "type": "Articulated skeleton",
+  "blurb": "A posable bone-colored squirrel skeleton with a bushy, bendy tail.",
+  "images": [
+    "/assets/img/shop/skeleton-squirrel-1.jpg",
+    "/assets/img/shop/skeleton-squirrel-2.jpg"
+  ],
+  "printHours": 4,
+  "ship": "small",
+  "addOn": 0,
+  "askOnly": false,
+  "show": true,
+  "available": true,
+  "added": "2026-12-05"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Articulated Stingray",
+  "category": "flexi",
+  "type": "Articulated stingray",
+  "blurb": "A wiggly stingray in sparkly copper-red with big cartoon eyes and a white underside.",
+  "images": [
+    "/assets/img/shop/articulated-stingray-1.jpg",
+    "/assets/img/shop/articulated-stingray-2.jpg"
+  ],
+  "printHours": 7,
+  "ship": "small",
+  "addOn": 0,
+  "askOnly": false,
+  "show": true,
+  "available": true,
+  "added": "2026-12-05"
+}

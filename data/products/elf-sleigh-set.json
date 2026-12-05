@@ -6,7 +6,9 @@
   "images": [
     "/assets/img/shop/elf-roll-holder-1.jpg",
     "/assets/img/shop/elf-roll-holder-2.jpg",
-    "/assets/img/shop/elf-sleigh-1.jpg"
+    "/assets/img/shop/elf-sleigh-1.jpg",
+    "/assets/img/shop/elf-sleigh-roll-holder-redgreen-1.jpg",
+    "/assets/img/shop/elf-post-roll-holder-1.jpg"
   ],
   "printHours": null,
   "addOn": 30,
@@ -14,5 +16,10 @@
   "ship": "large",
   "show": true,
   "available": true,
-  "added": "2026-11-13"
+  "added": "2026-11-13",
+  "optionLabel": "Color",
+  "optionChoices": [
+    "Black",
+    "Red & green"
+  ]
 }

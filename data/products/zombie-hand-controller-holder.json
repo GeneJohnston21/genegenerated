@@ -1,0 +1,17 @@
+{
+  "name": "Zombie Hand Controller Holder",
+  "category": "controller-holders",
+  "type": "Controller holder",
+  "blurb": "A zombie hand bursting out of the dirt, with a beetle and a worm for company, holding your controller upright.",
+  "images": [
+    "/assets/img/shop/zombie-hand-controller-holder-1.jpg",
+    "/assets/img/shop/zombie-hand-controller-holder-2.jpg"
+  ],
+  "printHours": 16,
+  "ship": "large",
+  "addOn": 0,
+  "askOnly": false,
+  "show": true,
+  "available": true,
+  "added": "2026-12-05"
+}

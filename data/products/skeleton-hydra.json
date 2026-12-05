@@ -1,0 +1,16 @@
+{
+  "name": "Three-Headed Skeleton Dragon",
+  "category": "flexi",
+  "type": "Articulated dragon",
+  "blurb": "A bone-colored skeleton dragon with three heads, each with its own bat wings. Every joint moves.",
+  "images": [
+    "/assets/img/shop/skeleton-hydra-1.jpg"
+  ],
+  "printHours": 14,
+  "ship": "large",
+  "addOn": 0,
+  "askOnly": false,
+  "show": true,
+  "available": true,
+  "added": "2026-12-05"
+}

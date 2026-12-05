@@ -1,0 +1,17 @@
+{
+  "name": "Articulated Shark",
+  "category": "flexi",
+  "type": "Articulated shark",
+  "blurb": "A flexible shark in charcoal grey with a scaled body that swishes side to side and a toothy open mouth.",
+  "images": [
+    "/assets/img/shop/articulated-shark-1.jpg",
+    "/assets/img/shop/articulated-shark-2.jpg"
+  ],
+  "printHours": 10,
+  "ship": "large",
+  "addOn": 0,
+  "askOnly": false,
+  "show": true,
+  "available": true,
+  "added": "2026-12-05"
+}

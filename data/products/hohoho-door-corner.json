@@ -1,0 +1,16 @@
+{
+  "name": "HO HO HO Door Corner",
+  "category": "christmas",
+  "type": "Door decor",
+  "blurb": "A Santa hat that sits on the corner of a door frame, with HO HO HO hanging down the side.",
+  "images": [
+    "/assets/img/shop/hohoho-door-corner-1.jpg"
+  ],
+  "printHours": 4,
+  "ship": "small",
+  "addOn": 0,
+  "askOnly": false,
+  "show": true,
+  "available": true,
+  "added": "2026-12-05"
+}

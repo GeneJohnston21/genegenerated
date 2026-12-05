@@ -102,6 +102,22 @@
     "_readme": "Ready-made pieces sold on the homepage. Prices in cents; Gene set the current ones on 13 Nov 2026 (shop.pricesConfirmed). Live checkout for a shop-only cart also needs shipping.confirmed. Departments hold subcategories; each item's category is a subcategory id and type is a short label (Wine holder, Candy bowl). A department or subcategory only appears on the site once something visible is in it, so it is safe to list ones not stocked yet. A department with offers (Custom work) shows each offer as a card linking to its page; price_text overrides the price line (null = ornament 'from' price). show:false hides a piece; available:false shows it sold out. ids are never reused. Optional per item: options {label, choices[{id,label}]} adds a required choice (e.g. color); personalize {label, max} adds a required text box (e.g. a name); askOnly:true shows the piece with an 'Ask Gene' button instead of a price and cart.",
     "items": [
       {
+        "id": "zombie-hand-controller-holder",
+        "name": "Zombie Hand Controller Holder",
+        "category": "controller-holders",
+        "type": "Controller holder",
+        "blurb": "A zombie hand bursting out of the dirt, with a beetle and a worm for company, holding your controller upright.",
+        "price": 3500,
+        "images": [
+          "/assets/img/shop/zombie-hand-controller-holder-1.jpg",
+          "/assets/img/shop/zombie-hand-controller-holder-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-12-05"
+      },
+      {
         "id": "knight-controller-holder",
         "name": "Knight Controller Holder",
         "category": "controller-holders",
@@ -122,12 +138,13 @@
         "name": "Skeleton Hand Controller Holder",
         "category": "controller-holders",
         "type": "Controller holder",
-        "blurb": "A bony hand in shimmering silk plastic that holds a game controller upright. Shown in purple; also comes in blue.",
+        "blurb": "A bony hand in shimmering silk plastic that holds a game controller upright. Shown in purple; also comes in blue or a color-shift that turns purple, blue and green as you walk past.",
         "price": 2000,
         "images": [
           "/assets/img/shop/hand-controller-holder-purple-1.jpg",
           "/assets/img/shop/hand-controller-holder-purple-2.jpg",
-          "/assets/img/shop/hand-controller-holder-blue-1.jpg"
+          "/assets/img/shop/hand-controller-holder-blue-1.jpg",
+          "/assets/img/shop/hand-controller-holder-shift-1.jpg"
         ],
         "show": true,
         "available": true,
@@ -143,9 +160,92 @@
             {
               "id": "blue",
               "label": "Blue"
+            },
+            {
+              "id": "color-shift",
+              "label": "Color-shift"
             }
           ]
         }
+      },
+      {
+        "id": "articulated-shark",
+        "name": "Articulated Shark",
+        "category": "flexi",
+        "type": "Articulated shark",
+        "blurb": "A flexible shark in charcoal grey with a scaled body that swishes side to side and a toothy open mouth.",
+        "price": 2000,
+        "images": [
+          "/assets/img/shop/articulated-shark-1.jpg",
+          "/assets/img/shop/articulated-shark-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-12-05"
+      },
+      {
+        "id": "articulated-stingray",
+        "name": "Articulated Stingray",
+        "category": "flexi",
+        "type": "Articulated stingray",
+        "blurb": "A wiggly stingray in sparkly copper-red with big cartoon eyes and a white underside.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/articulated-stingray-1.jpg",
+          "/assets/img/shop/articulated-stingray-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-12-05"
+      },
+      {
+        "id": "skeleton-ankylosaurus",
+        "name": "Skeleton Ankylosaurus",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored ankylosaurus skeleton with a club tail.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-ankylosaurus-1.jpg",
+          "/assets/img/shop/skeleton-ankylosaurus-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-12-05"
+      },
+      {
+        "id": "skeleton-squirrel",
+        "name": "Skeleton Squirrel",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored squirrel skeleton with a bushy, bendy tail.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-squirrel-1.jpg",
+          "/assets/img/shop/skeleton-squirrel-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-12-05"
+      },
+      {
+        "id": "skeleton-hydra",
+        "name": "Three-Headed Skeleton Dragon",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A bone-colored skeleton dragon with three heads, each with its own bat wings. Every joint moves.",
+        "price": 3000,
+        "images": [
+          "/assets/img/shop/skeleton-hydra-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-12-05"
       },
       {
         "id": "ankylosaurus",
@@ -358,6 +458,21 @@
         "askOnly": true
       },
       {
+        "id": "hohoho-door-corner",
+        "name": "HO HO HO Door Corner",
+        "category": "christmas",
+        "type": "Door decor",
+        "blurb": "A Santa hat that sits on the corner of a door frame, with HO HO HO hanging down the side.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/hohoho-door-corner-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-12-05"
+      },
+      {
         "id": "angel-trio",
         "name": "Angel Trio",
         "category": "christmas",
@@ -466,12 +581,27 @@
         "images": [
           "/assets/img/shop/elf-roll-holder-1.jpg",
           "/assets/img/shop/elf-roll-holder-2.jpg",
-          "/assets/img/shop/elf-sleigh-1.jpg"
+          "/assets/img/shop/elf-sleigh-1.jpg",
+          "/assets/img/shop/elf-sleigh-roll-holder-redgreen-1.jpg",
+          "/assets/img/shop/elf-post-roll-holder-1.jpg"
         ],
         "show": true,
         "available": true,
         "ship": "large",
-        "added": "2026-11-13"
+        "added": "2026-11-13",
+        "options": {
+          "label": "Color",
+          "choices": [
+            {
+              "id": "black",
+              "label": "Black"
+            },
+            {
+              "id": "red-green",
+              "label": "Red & green"
+            }
+          ]
+        }
       },
       {
         "id": "elf-legs-bowl",
