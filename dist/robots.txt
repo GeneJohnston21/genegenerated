@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://genegenerated.com/sitemap.xml
+Disallow: /admin/

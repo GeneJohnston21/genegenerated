@@ -1,0 +1,696 @@
+{
+  "_readme": "Prices are in cents. Checkout reads this file, so the site and the charge always match. Set pricesConfirmed to true once Gene has confirmed every number below; until then the site shows TODO badges and live (real-money) checkout is refused.",
+  "pricesConfirmed": true,
+  "currency": "usd",
+  "products": {
+    "name": {
+      "label": "Name ornament",
+      "unit": 2000,
+      "bundle": {
+        "size": 3,
+        "price": 4500
+      }
+    },
+    "photo": {
+      "label": "Photo ornament",
+      "unit": 2500
+    },
+    "table": {
+      "label": "Ornament from the table",
+      "unit": 2000,
+      "bundle": {
+        "size": 3,
+        "price": 4500
+      }
+    }
+  },
+  "photoInstall": {
+    "label": "Gene installs your photo",
+    "price": 500
+  },
+  "shipping": {
+    "label": "US shipping",
+    "sizes": {
+      "small": {
+        "label": "Small-parcel US shipping",
+        "price": 600
+      },
+      "large": {
+        "label": "Boxed US shipping",
+        "price": 1200
+      }
+    },
+    "countries": [
+      "US"
+    ],
+    "estimate": "Ships in about 5 business days",
+    "confirmed": true,
+    "_readme": "Each shop item has ship: small (padded mailer) or large (box). An order pays the rate of its largest piece. Ornaments ship small."
+  },
+  "pickup": {
+    "label": "Local pickup",
+    "note": "Free local pickup: Gene will text you to set a time, or grab it at the craft fair."
+  },
+  "shapes": {
+    "bauble": "Round bauble",
+    "star": "Star"
+  },
+  "schemes": {
+    "classic": {
+      "label": "Classic red",
+      "body": "#e8384c",
+      "ink": "#ffd27a",
+      "accent": "#ffffff"
+    },
+    "cobalt": {
+      "label": "Cobalt",
+      "body": "#3f6cf0",
+      "ink": "#ffffff",
+      "accent": "#ffc145"
+    },
+    "emerald": {
+      "label": "Emerald",
+      "body": "#18a566",
+      "ink": "#fff6dc",
+      "accent": "#ff4d5e"
+    },
+    "gold": {
+      "label": "Gold",
+      "body": "#f2b233",
+      "ink": "#7a1020",
+      "accent": "#ffffff"
+    },
+    "orange": {
+      "label": "Orange",
+      "body": "#ff8a3d",
+      "ink": "#1b1030",
+      "accent": "#ffffff"
+    },
+    "snow": {
+      "label": "Snow white",
+      "body": "#f3f1ec",
+      "ink": "#c81e3a",
+      "accent": "#18a566"
+    }
+  },
+  "limits": {
+    "nameMax": 14,
+    "captionMax": 22,
+    "qtyMax": 20
+  },
+  "shop": {
+    "_readme": "Ready-made pieces sold on the homepage. Prices in cents; Gene set the current ones on 13 Nov 2026 (shop.pricesConfirmed). Live checkout for a shop-only cart also needs shipping.confirmed. Departments hold subcategories; each item's category is a subcategory id and type is a short label (Wine holder, Candy bowl). A department or subcategory only appears on the site once something visible is in it, so it is safe to list ones not stocked yet. A department with offers (Custom work) shows each offer as a card linking to its page; price_text overrides the price line (null = ornament 'from' price). show:false hides a piece; available:false shows it sold out. ids are never reused. Optional per item: options {label, choices[{id,label}]} adds a required choice (e.g. color); personalize {label, max} adds a required text box (e.g. a name); askOnly:true shows the piece with an 'Ask Gene' button instead of a price and cart.",
+    "items": [
+      {
+        "id": "knight-controller-holder",
+        "name": "Knight Controller Holder",
+        "category": "controller-holders",
+        "type": "Controller holder",
+        "blurb": "An armored knight in copper on a cracked-stone base, holding your controller in his hands.",
+        "price": 3500,
+        "images": [
+          "/assets/img/shop/knight-controller-holder-2.jpg",
+          "/assets/img/shop/knight-controller-holder-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "hand-controller-holder",
+        "name": "Skeleton Hand Controller Holder",
+        "category": "controller-holders",
+        "type": "Controller holder",
+        "blurb": "A bony hand in shimmering silk plastic that holds a game controller upright. Shown in purple; also comes in blue.",
+        "price": 2000,
+        "images": [
+          "/assets/img/shop/hand-controller-holder-purple-1.jpg",
+          "/assets/img/shop/hand-controller-holder-purple-2.jpg",
+          "/assets/img/shop/hand-controller-holder-blue-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29",
+        "options": {
+          "label": "Color",
+          "choices": [
+            {
+              "id": "purple",
+              "label": "Purple"
+            },
+            {
+              "id": "blue",
+              "label": "Blue"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ankylosaurus",
+        "name": "Ankylosaurus",
+        "category": "flexi",
+        "type": "Articulated dinosaur",
+        "blurb": "A wiggly, posable ankylosaurus in olive green with copper armor.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/ankylosaurus-1.jpg",
+          "/assets/img/shop/ankylosaurus-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "robot",
+        "name": "Articulated Robot",
+        "category": "flexi",
+        "type": "Articulated robot",
+        "blurb": "A posable robot in shimmering purple, green and blue, with a spiked mace for one hand.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/robot-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "fox-figures",
+        "name": "Fox Figures",
+        "category": "figures",
+        "type": "Figures",
+        "blurb": "A big fox and a little fox in striped sweaters, made from a child's drawing. Sold as a pair.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/fox-figures-1.jpg",
+          "/assets/img/shop/fox-figures-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "frenchie",
+        "name": "French Bulldog with Swap Head",
+        "category": "flexi",
+        "type": "Articulated dog",
+        "blurb": "A posable French bulldog in sunglasses, with a second big-eyed head to swap in.",
+        "price": 2500,
+        "images": [
+          "/assets/img/shop/frenchie-1.jpg",
+          "/assets/img/shop/frenchie-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "mech-dragon",
+        "name": "Mech Dragon",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A steampunk dragon with jointed body and wings in shifting blue, purple and green.",
+        "price": 2000,
+        "images": [
+          "/assets/img/shop/mech-dragon-1.jpg",
+          "/assets/img/shop/mech-dragon-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "skeleton-cat",
+        "name": "Skeleton Cat",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored cat skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-cat-1.jpg",
+          "/assets/img/shop/skeleton-cat-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "skeleton-dog",
+        "name": "Skeleton Dog",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored dog skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-dog-1.jpg",
+          "/assets/img/shop/skeleton-dog-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "skeleton-dragon-blue",
+        "name": "Skeleton Dragon, Blue",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A cobalt skeleton dragon with white horns, claws and wings. Every joint moves.",
+        "price": 2000,
+        "images": [
+          "/assets/img/shop/skeleton-dragon-blue-1.jpg",
+          "/assets/img/shop/skeleton-dragon-blue-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "skeleton-dragon-bone",
+        "name": "Skeleton Dragon, Bone",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A bone-colored skeleton dragon with tattered wings. Every joint moves.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-dragon-bone-1.jpg",
+          "/assets/img/shop/skeleton-dragon-bone-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "skeleton-horse",
+        "name": "Skeleton Horse",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored horse skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-horse-1.jpg",
+          "/assets/img/shop/skeleton-horse-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "skeleton-trex",
+        "name": "Skeleton T. rex",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored T. rex skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-trex-1.jpg",
+          "/assets/img/shop/skeleton-trex-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "skeleton-triceratops",
+        "name": "Skeleton Triceratops",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored triceratops skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-triceratops-1.jpg",
+          "/assets/img/shop/skeleton-triceratops-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "frog-wine-holder",
+        "name": "Frog Wine Holder",
+        "category": "kitchen",
+        "type": "Wine holder",
+        "blurb": "A frog lounging on its back with its legs up, holding a bottle of wine. Green and copper camo with gold eyes. A big print, about 50 hours, so it's made to order: ask Gene for a quote.",
+        "price": null,
+        "images": [
+          "/assets/img/shop/frog-wine-holder-bottle-1.jpg",
+          "/assets/img/shop/frog-wine-holder-bottle-2.jpg",
+          "/assets/img/shop/frog-wine-holder-1.jpg",
+          "/assets/img/shop/frog-wine-holder-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29",
+        "askOnly": true
+      },
+      {
+        "id": "angel-trio",
+        "name": "Angel Trio",
+        "category": "christmas",
+        "type": "Figurines",
+        "blurb": "A set of three slim angels in shimmering charcoal with gold wings: one with a heart, one with a halo, one with a star.",
+        "price": 2000,
+        "images": [
+          "/assets/img/shop/angel-trio-1.jpg",
+          "/assets/img/shop/angel-trio-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "christmas-door-corner",
+        "name": "Merry Christmas Door Corner",
+        "category": "christmas",
+        "type": "Door decor",
+        "blurb": "A black-and-white winter scene that sits on the corner of a door frame: cabin, Santa's sleigh, snowman, reindeer and baubles.",
+        "price": 500,
+        "images": [
+          "/assets/img/shop/christmas-door-corner-1.jpg",
+          "/assets/img/shop/christmas-door-corner-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "ornament-trinket-box",
+        "name": "Ornament Trinket Box",
+        "category": "christmas",
+        "type": "Trinket box",
+        "blurb": "A silver bauble with holly and star relief that opens into a little box for jewelry, a gift card or a note.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/ornament-trinket-box-2.jpg",
+          "/assets/img/shop/ornament-trinket-box-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "name-star",
+        "name": "Personalized Name Star",
+        "category": "christmas",
+        "type": "Ornament",
+        "blurb": "A red star with a green border and snowflakes, with any name raised across the front. Hang it on the tree or tie it to a gift. (Trinket box sold separately.)",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/olivia-star-1.jpg",
+          "/assets/img/shop/olivia-star-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-29",
+        "personalize": {
+          "label": "Name on the star",
+          "max": 12
+        }
+      },
+      {
+        "id": "santa-sponge-holder",
+        "name": "Santa Sponge Holder",
+        "category": "christmas",
+        "type": "Sponge holder",
+        "blurb": "Santa sits on the edge of the sink with his legs dangling and holds your scrub sponge so it can dry. Red, white and black with a gold sack.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/santa-sponge-holder-1.jpg",
+          "/assets/img/shop/santa-sponge-holder-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-29"
+      },
+      {
+        "id": "elf-sleigh",
+        "name": "Elf & Sleigh",
+        "category": "christmas",
+        "type": "Roll holder",
+        "blurb": "An elf pushing his sleigh, with a post for the spare roll.",
+        "price": 3000,
+        "images": [
+          "/assets/img/shop/elf-sleigh-1.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-13"
+      },
+      {
+        "id": "elf-sleigh-set",
+        "name": "Elf & Sleigh Roll Holder Set",
+        "category": "christmas",
+        "type": "Roll holder",
+        "blurb": "Two for the bathroom: an elf hauling the spare roll, and an elf pushing his sleigh with a post for another. Sold as a set of 2.",
+        "price": 3000,
+        "images": [
+          "/assets/img/shop/elf-roll-holder-1.jpg",
+          "/assets/img/shop/elf-roll-holder-2.jpg",
+          "/assets/img/shop/elf-sleigh-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-13"
+      },
+      {
+        "id": "elf-legs-bowl",
+        "name": "Elf Legs Bowl",
+        "category": "christmas",
+        "type": "Candy bowl",
+        "blurb": "Shiny green with curly red elf shoes and a white fur rim.",
+        "price": 3500,
+        "images": [
+          "/assets/img/shop/elf-legs-bowl-1.jpg",
+          "/assets/img/shop/elf-legs-bowl-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-13"
+      },
+      {
+        "id": "elf-roll-holder",
+        "name": "Elf Roll Holder",
+        "category": "christmas",
+        "type": "Roll holder",
+        "blurb": "A little elf hauling the spare roll. The bathroom's favorite holiday guest.",
+        "price": 2500,
+        "images": [
+          "/assets/img/shop/elf-roll-holder-1.jpg",
+          "/assets/img/shop/elf-roll-holder-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-13"
+      },
+      {
+        "id": "holiday-hand-wine-holder",
+        "name": "Holiday Hand Wine Holder",
+        "category": "christmas",
+        "type": "Wine holder",
+        "blurb": "A green hand with a fur cuff that holds a bottle at a tilt.",
+        "price": 4500,
+        "images": [
+          "/assets/img/shop/holiday-hand-wine-holder-bottle.jpg",
+          "/assets/img/shop/holiday-hand-wine-holder-1.jpg",
+          "/assets/img/shop/holiday-hand-wine-holder-2.jpg",
+          "/assets/img/shop/holiday-hand-wine-holder-4.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-13"
+      },
+      {
+        "id": "merry-tree-sign",
+        "name": "Merry Christmas Tree Sign",
+        "category": "christmas",
+        "type": "Sign",
+        "blurb": "Flowing script shaped like a tree, in red and green, topped with a star.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/merry-tree-sign-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small",
+        "added": "2026-11-13"
+      },
+      {
+        "id": "reindeer-wine-holder",
+        "name": "Reindeer Wine Holder",
+        "category": "christmas",
+        "type": "Wine holder",
+        "blurb": "A resting reindeer in metallic silver that cradles a bottle. A hostess gift that stays out all season.",
+        "price": 3000,
+        "images": [
+          "/assets/img/shop/reindeer-wine-holder-bottle.jpg",
+          "/assets/img/shop/reindeer-wine-holder-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-13"
+      },
+      {
+        "id": "santa-bowl",
+        "name": "Santa Belly Bowl",
+        "category": "christmas",
+        "type": "Candy bowl",
+        "blurb": "Red suit, black belt, gold buckle and little boots. Made for candy or keys.",
+        "price": 3000,
+        "images": [
+          "/assets/img/shop/santa-bowl-1.jpg",
+          "/assets/img/shop/santa-bowl-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "added": "2026-11-13"
+      }
+    ],
+    "pricesConfirmed": true,
+    "departments": [
+      {
+        "id": "custom",
+        "label": "Custom work",
+        "offers": [
+          {
+            "id": "drawings",
+            "label": "Drawings into figures",
+            "link": "/custom.html#drawings",
+            "title": "Your kid's drawing, as a figure",
+            "blurb": "Send a drawing and Gene turns it into a 3D-printed figure in the same colors.",
+            "price_text": "$50 + $2/print hr",
+            "image": "/assets/img/custom/drawing-to-figure.jpg"
+          },
+          {
+            "id": "busts",
+            "label": "Custom busts",
+            "link": "/custom.html#busts",
+            "title": "Your photo, as a bust",
+            "blurb": "Send a photo and Gene models and prints a 6-inch faux-marble bust of you, someone you love, or your pet.",
+            "price_text": "$75 · 6 in",
+            "image": "/assets/img/custom/photo-to-bust.jpg"
+          },
+          {
+            "id": "ornaments",
+            "label": "Custom ornaments",
+            "link": "/design.html",
+            "title": "Design your own ornament",
+            "blurb": "Design a name or photo ornament and spin it in 3D before you buy.",
+            "price_text": null,
+            "image": null
+          }
+        ]
+      },
+      {
+        "id": "gaming",
+        "label": "Gaming",
+        "subs": [
+          {
+            "id": "controller-holders",
+            "label": "Controller holders"
+          },
+          {
+            "id": "headset-stands",
+            "label": "Headset stands"
+          },
+          {
+            "id": "game-storage",
+            "label": "Game storage"
+          }
+        ]
+      },
+      {
+        "id": "toys",
+        "label": "Toys",
+        "subs": [
+          {
+            "id": "fidgets",
+            "label": "Fidgets"
+          },
+          {
+            "id": "figures",
+            "label": "Figures"
+          },
+          {
+            "id": "flexi",
+            "label": "Flexi & articulated"
+          }
+        ]
+      },
+      {
+        "id": "home",
+        "label": "Home",
+        "subs": [
+          {
+            "id": "kitchen",
+            "label": "Kitchen & bar"
+          },
+          {
+            "id": "decor",
+            "label": "Decor"
+          },
+          {
+            "id": "organizers",
+            "label": "Organizers"
+          }
+        ]
+      },
+      {
+        "id": "holidays",
+        "label": "Holidays",
+        "subs": [
+          {
+            "id": "christmas",
+            "label": "Christmas"
+          },
+          {
+            "id": "halloween",
+            "label": "Halloween"
+          },
+          {
+            "id": "thanksgiving",
+            "label": "Thanksgiving"
+          },
+          {
+            "id": "easter",
+            "label": "Easter"
+          },
+          {
+            "id": "valentines",
+            "label": "Valentine's Day"
+          },
+          {
+            "id": "july-4th",
+            "label": "4th of July"
+          }
+        ]
+      }
+    ],
+    "_items": "Generated from data/products/*.json by tools/build-catalog.mjs. Edit pieces in /admin (or those files), not here."
+  }
+}
