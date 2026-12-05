@@ -1,6 +1,0 @@
-{
-  "_readme": "Pricing for ready-made pieces. Price = print hours x hourly rate, rounded up to the next 'roundUpTo' dollars (never under 'minimum'), plus the piece's add-on amount. Edited in /admin under Settings.",
-  "hourlyRate": 2,
-  "minimum": 5,
-  "roundUpTo": 5
-}
