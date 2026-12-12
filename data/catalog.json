@@ -102,6 +102,21 @@
     "_readme": "Ready-made pieces sold on the homepage. Prices in cents; Gene set the current ones on 13 Nov 2026 (shop.pricesConfirmed). Live checkout for a shop-only cart also needs shipping.confirmed. Departments hold subcategories; each item's category is a subcategory id and type is a short label (Wine holder, Candy bowl). A department or subcategory only appears on the site once something visible is in it, so it is safe to list ones not stocked yet. A department with offers (Custom work) shows each offer as a card linking to its page; price_text overrides the price line (null = ornament 'from' price). show:false hides a piece; available:false shows it sold out. ids are never reused. Optional per item: options {label, choices[{id,label}]} adds a required choice (e.g. color); personalize {label, max} adds a required text box (e.g. a name); askOnly:true shows the piece with an 'Ask Gene' button instead of a price and cart.",
     "items": [
       {
+        "id": "zombie-hand-controller-holder",
+        "name": "Zombie Hand Controller Holder",
+        "category": "controller-holders",
+        "type": "Controller holder",
+        "blurb": "A zombie hand bursting out of the dirt, with a beetle and a worm for company, holding your controller upright.",
+        "price": 3500,
+        "images": [
+          "/assets/img/shop/zombie-hand-controller-holder-1.jpg",
+          "/assets/img/shop/zombie-hand-controller-holder-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large"
+      },
+      {
         "id": "knight-controller-holder",
         "name": "Knight Controller Holder",
         "category": "controller-holders",
@@ -121,15 +136,17 @@
         "name": "Skeleton Hand Controller Holder",
         "category": "controller-holders",
         "type": "Controller holder",
-        "blurb": "A bony hand in shimmering silk plastic that holds a game controller upright. Shown in purple; also comes in blue.",
+        "blurb": "A bony hand in shimmering silk plastic that holds a game controller upright. Shown in purple; also comes in blue or a color-shift that turns purple, blue and green as you walk past.",
         "price": 2000,
         "images": [
           "/assets/img/shop/hand-controller-holder-purple-1.jpg",
           "/assets/img/shop/hand-controller-holder-purple-2.jpg",
-          "/assets/img/shop/hand-controller-holder-blue-1.jpg"
+          "/assets/img/shop/hand-controller-holder-blue-1.jpg",
+          "/assets/img/shop/hand-controller-holder-shift-1.jpg"
         ],
         "show": true,
         "available": true,
+        "ship": "large",
         "options": {
           "label": "Color",
           "choices": [
@@ -140,10 +157,116 @@
             {
               "id": "blue",
               "label": "Blue"
+            },
+            {
+              "id": "color-shift",
+              "label": "Color-shift"
             }
           ]
-        },
+        }
+      },
+      {
+        "id": "articulated-shark",
+        "name": "Articulated Shark",
+        "category": "flexi",
+        "type": "Articulated shark",
+        "blurb": "A flexible shark in charcoal grey with a scaled body that swishes side to side and a toothy open mouth.",
+        "price": 2000,
+        "images": [
+          "/assets/img/shop/articulated-shark-1.jpg",
+          "/assets/img/shop/articulated-shark-2.jpg"
+        ],
+        "show": true,
+        "available": true,
         "ship": "large"
+      },
+      {
+        "id": "articulated-stingray",
+        "name": "Articulated Stingray",
+        "category": "flexi",
+        "type": "Articulated stingray",
+        "blurb": "A wiggly stingray in sparkly copper-red with big cartoon eyes and a white underside.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/articulated-stingray-1.jpg",
+          "/assets/img/shop/articulated-stingray-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small"
+      },
+      {
+        "id": "skeleton-ankylosaurus",
+        "name": "Skeleton Ankylosaurus",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored ankylosaurus skeleton with a club tail.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-ankylosaurus-1.jpg",
+          "/assets/img/shop/skeleton-ankylosaurus-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small"
+      },
+      {
+        "id": "skeleton-squirrel",
+        "name": "Skeleton Squirrel",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored squirrel skeleton with a bushy, bendy tail.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-squirrel-1.jpg",
+          "/assets/img/shop/skeleton-squirrel-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small"
+      },
+      {
+        "id": "skeleton-hydra",
+        "name": "Three-Headed Skeleton Dragon",
+        "category": "flexi",
+        "type": "Articulated dragon",
+        "blurb": "A bone-colored skeleton dragon with three heads, each with its own bat wings. Every joint moves.",
+        "price": 3000,
+        "images": [
+          "/assets/img/shop/skeleton-hydra-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large"
+      },
+      {
+        "id": "ankylosaurus",
+        "name": "Ankylosaurus",
+        "category": "flexi",
+        "type": "Articulated dinosaur",
+        "blurb": "A wiggly, posable ankylosaurus in olive green with copper armor.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/ankylosaurus-1.jpg",
+          "/assets/img/shop/ankylosaurus-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small"
+      },
+      {
+        "id": "robot",
+        "name": "Articulated Robot",
+        "category": "flexi",
+        "type": "Articulated robot",
+        "blurb": "A posable robot in shimmering purple, green and blue, with a spiked mace for one hand.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/robot-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small"
       },
       {
         "id": "fox-figures",
@@ -158,23 +281,8 @@
         ],
         "show": false,
         "available": true,
-        "todo": "Not for sale: custom example only (custom.html#drawings)",
-        "ship": "small"
-      },
-      {
-        "id": "mech-dragon",
-        "name": "Mech Dragon",
-        "category": "flexi",
-        "type": "Articulated dragon",
-        "blurb": "A steampunk dragon with jointed body and wings in shifting blue, purple and green.",
-        "price": 2000,
-        "images": [
-          "/assets/img/shop/mech-dragon-1.jpg",
-          "/assets/img/shop/mech-dragon-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "large"
+        "ship": "small",
+        "todo": "Not for sale: custom example only (custom.html#drawings)"
       },
       {
         "id": "frenchie",
@@ -192,15 +300,45 @@
         "ship": "large"
       },
       {
-        "id": "ankylosaurus",
-        "name": "Ankylosaurus",
+        "id": "mech-dragon",
+        "name": "Mech Dragon",
         "category": "flexi",
-        "type": "Articulated dinosaur",
-        "blurb": "A wiggly, posable ankylosaurus in olive green with copper armor.",
-        "price": 1500,
+        "type": "Articulated dragon",
+        "blurb": "A steampunk dragon with jointed body and wings in shifting blue, purple and green.",
+        "price": 2000,
         "images": [
-          "/assets/img/shop/ankylosaurus-1.jpg",
-          "/assets/img/shop/ankylosaurus-2.jpg"
+          "/assets/img/shop/mech-dragon-1.jpg",
+          "/assets/img/shop/mech-dragon-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large"
+      },
+      {
+        "id": "skeleton-cat",
+        "name": "Skeleton Cat",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored cat skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-cat-1.jpg",
+          "/assets/img/shop/skeleton-cat-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "small"
+      },
+      {
+        "id": "skeleton-dog",
+        "name": "Skeleton Dog",
+        "category": "flexi",
+        "type": "Articulated skeleton",
+        "blurb": "A posable bone-colored dog skeleton.",
+        "price": 1000,
+        "images": [
+          "/assets/img/shop/skeleton-dog-1.jpg",
+          "/assets/img/shop/skeleton-dog-2.jpg"
         ],
         "show": true,
         "available": true,
@@ -231,36 +369,6 @@
         "images": [
           "/assets/img/shop/skeleton-dragon-bone-1.jpg",
           "/assets/img/shop/skeleton-dragon-bone-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "small"
-      },
-      {
-        "id": "skeleton-dog",
-        "name": "Skeleton Dog",
-        "category": "flexi",
-        "type": "Articulated skeleton",
-        "blurb": "A posable bone-colored dog skeleton.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/skeleton-dog-1.jpg",
-          "/assets/img/shop/skeleton-dog-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "small"
-      },
-      {
-        "id": "skeleton-cat",
-        "name": "Skeleton Cat",
-        "category": "flexi",
-        "type": "Articulated skeleton",
-        "blurb": "A posable bone-colored cat skeleton.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/skeleton-cat-1.jpg",
-          "/assets/img/shop/skeleton-cat-2.jpg"
         ],
         "show": true,
         "available": true,
@@ -312,20 +420,6 @@
         "ship": "small"
       },
       {
-        "id": "robot",
-        "name": "Articulated Robot",
-        "category": "flexi",
-        "type": "Articulated robot",
-        "blurb": "A posable robot in shimmering purple, green and blue, with a spiked mace for one hand.",
-        "price": 1000,
-        "images": [
-          "/assets/img/shop/robot-1.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "small"
-      },
-      {
         "id": "frog-wine-holder",
         "name": "Frog Wine Holder",
         "category": "kitchen",
@@ -340,147 +434,22 @@
         ],
         "show": true,
         "available": true,
-        "askOnly": true,
-        "ship": "large"
+        "ship": "large",
+        "askOnly": true
       },
       {
-        "id": "elf-sleigh-set",
-        "name": "Elf & Sleigh Roll Holder Set",
+        "id": "hohoho-door-corner",
+        "name": "HO HO HO Door Corner",
         "category": "christmas",
-        "type": "Roll holder",
-        "blurb": "Two for the bathroom: an elf hauling the spare roll, and an elf pushing his sleigh with a post for another. Sold as a set of 2.",
-        "price": 3000,
+        "type": "Door decor",
+        "blurb": "A Santa hat that sits on the corner of a door frame, with HO HO HO hanging down the side.",
+        "price": 1000,
         "images": [
-          "/assets/img/shop/elf-roll-holder-1.jpg",
-          "/assets/img/shop/elf-roll-holder-2.jpg",
-          "/assets/img/shop/elf-sleigh-1.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "large"
-      },
-      {
-        "id": "elf-roll-holder",
-        "name": "Elf Roll Holder",
-        "category": "christmas",
-        "type": "Roll holder",
-        "blurb": "A little elf hauling the spare roll. The bathroom's favorite holiday guest.",
-        "price": 2500,
-        "images": [
-          "/assets/img/shop/elf-roll-holder-1.jpg",
-          "/assets/img/shop/elf-roll-holder-2.jpg"
-        ],
-        "show": false,
-        "available": true,
-        "_note": "Replaced by elf-sleigh-set (13 Nov 2026). Keep the id retired.",
-        "ship": "large"
-      },
-      {
-        "id": "elf-sleigh",
-        "name": "Elf & Sleigh",
-        "category": "christmas",
-        "type": "Roll holder",
-        "blurb": "An elf pushing his sleigh, with a post for the spare roll.",
-        "price": 3000,
-        "images": [
-          "/assets/img/shop/elf-sleigh-1.jpg"
-        ],
-        "show": false,
-        "available": true,
-        "_note": "Replaced by elf-sleigh-set (13 Nov 2026). Keep the id retired.",
-        "ship": "large"
-      },
-      {
-        "id": "reindeer-wine-holder",
-        "name": "Reindeer Wine Holder",
-        "category": "christmas",
-        "type": "Wine holder",
-        "blurb": "A resting reindeer in metallic silver that cradles a bottle. A hostess gift that stays out all season.",
-        "price": 3000,
-        "images": [
-          "/assets/img/shop/reindeer-wine-holder-bottle.jpg",
-          "/assets/img/shop/reindeer-wine-holder-1.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "large"
-      },
-      {
-        "id": "santa-bowl",
-        "name": "Santa Belly Bowl",
-        "category": "christmas",
-        "type": "Candy bowl",
-        "blurb": "Red suit, black belt, gold buckle and little boots. Made for candy or keys.",
-        "price": 3000,
-        "images": [
-          "/assets/img/shop/santa-bowl-1.jpg",
-          "/assets/img/shop/santa-bowl-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "large"
-      },
-      {
-        "id": "elf-legs-bowl",
-        "name": "Elf Legs Bowl",
-        "category": "christmas",
-        "type": "Candy bowl",
-        "blurb": "Shiny green with curly red elf shoes and a white fur rim.",
-        "price": 3500,
-        "images": [
-          "/assets/img/shop/elf-legs-bowl-1.jpg",
-          "/assets/img/shop/elf-legs-bowl-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "large"
-      },
-      {
-        "id": "merry-tree-sign",
-        "name": "Merry Christmas Tree Sign",
-        "category": "christmas",
-        "type": "Sign",
-        "blurb": "Flowing script shaped like a tree, in red and green, topped with a star.",
-        "price": 1500,
-        "images": [
-          "/assets/img/shop/merry-tree-sign-1.jpg"
+          "/assets/img/shop/hohoho-door-corner-1.jpg"
         ],
         "show": true,
         "available": true,
         "ship": "small"
-      },
-      {
-        "id": "holiday-hand-wine-holder",
-        "name": "Holiday Hand Wine Holder",
-        "category": "christmas",
-        "type": "Wine holder",
-        "blurb": "A green hand with a fur cuff that holds a bottle at a tilt.",
-        "price": 4500,
-        "images": [
-          "/assets/img/shop/holiday-hand-wine-holder-bottle.jpg",
-          "/assets/img/shop/holiday-hand-wine-holder-1.jpg",
-          "/assets/img/shop/holiday-hand-wine-holder-2.jpg",
-          "/assets/img/shop/holiday-hand-wine-holder-4.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "_note": "Gene holds a commercial licence for the model from its maker (13 Nov 2026). Never name or tag it after any film or book character.",
-        "ship": "large"
-      },
-      {
-        "id": "santa-sponge-holder",
-        "name": "Santa Sponge Holder",
-        "category": "christmas",
-        "type": "Sponge holder",
-        "blurb": "Santa sits on the edge of the sink with his legs dangling and holds your scrub sponge so it can dry. Red, white and black with a gold sack.",
-        "price": 1500,
-        "images": [
-          "/assets/img/shop/santa-sponge-holder-1.jpg",
-          "/assets/img/shop/santa-sponge-holder-2.jpg"
-        ],
-        "show": true,
-        "available": true,
-        "ship": "large"
       },
       {
         "id": "angel-trio",
@@ -525,8 +494,8 @@
         ],
         "show": true,
         "available": true,
-        "todo": "Gene: photo of it open, full of candy, lid beside it -> make that images[0]",
-        "ship": "large"
+        "ship": "large",
+        "todo": "Gene: photo of it open, full of candy, lid beside it -> make that images[0]"
       },
       {
         "id": "name-star",
@@ -541,11 +510,165 @@
         ],
         "show": true,
         "available": true,
+        "ship": "small",
         "personalize": {
           "label": "Name on the star",
           "max": 12
-        },
+        }
+      },
+      {
+        "id": "santa-sponge-holder",
+        "name": "Santa Sponge Holder",
+        "category": "christmas",
+        "type": "Sponge holder",
+        "blurb": "Santa sits on the edge of the sink with his legs dangling and holds your scrub sponge so it can dry. Red, white and black with a gold sack.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/santa-sponge-holder-1.jpg",
+          "/assets/img/shop/santa-sponge-holder-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large"
+      },
+      {
+        "id": "elf-sleigh",
+        "name": "Elf & Sleigh",
+        "category": "christmas",
+        "type": "Roll holder",
+        "blurb": "An elf pushing his sleigh, with a post for the spare roll.",
+        "price": 3000,
+        "images": [
+          "/assets/img/shop/elf-sleigh-1.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "ship": "large",
+        "_note": "Replaced by elf-sleigh-set (13 Nov 2026). Keep the id retired."
+      },
+      {
+        "id": "elf-sleigh-set",
+        "name": "Elf & Sleigh Roll Holder Set",
+        "category": "christmas",
+        "type": "Roll holder",
+        "blurb": "Two for the bathroom: an elf hauling the spare roll, and an elf pushing his sleigh with a post for another. Sold as a set of 2.",
+        "price": 3000,
+        "images": [
+          "/assets/img/shop/elf-roll-holder-1.jpg",
+          "/assets/img/shop/elf-roll-holder-2.jpg",
+          "/assets/img/shop/elf-sleigh-1.jpg",
+          "/assets/img/shop/elf-sleigh-roll-holder-redgreen-1.jpg",
+          "/assets/img/shop/elf-post-roll-holder-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "options": {
+          "label": "Color",
+          "choices": [
+            {
+              "id": "black",
+              "label": "Black"
+            },
+            {
+              "id": "red-green",
+              "label": "Red & green"
+            }
+          ]
+        }
+      },
+      {
+        "id": "elf-legs-bowl",
+        "name": "Elf Legs Bowl",
+        "category": "christmas",
+        "type": "Candy bowl",
+        "blurb": "Shiny green with curly red elf shoes and a white fur rim.",
+        "price": 3500,
+        "images": [
+          "/assets/img/shop/elf-legs-bowl-1.jpg",
+          "/assets/img/shop/elf-legs-bowl-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large"
+      },
+      {
+        "id": "elf-roll-holder",
+        "name": "Elf Roll Holder",
+        "category": "christmas",
+        "type": "Roll holder",
+        "blurb": "A little elf hauling the spare roll. The bathroom's favorite holiday guest.",
+        "price": 2500,
+        "images": [
+          "/assets/img/shop/elf-roll-holder-1.jpg",
+          "/assets/img/shop/elf-roll-holder-2.jpg"
+        ],
+        "show": false,
+        "available": true,
+        "ship": "large",
+        "_note": "Replaced by elf-sleigh-set (13 Nov 2026). Keep the id retired."
+      },
+      {
+        "id": "holiday-hand-wine-holder",
+        "name": "Holiday Hand Wine Holder",
+        "category": "christmas",
+        "type": "Wine holder",
+        "blurb": "A green hand with a fur cuff that holds a bottle at a tilt.",
+        "price": 4500,
+        "images": [
+          "/assets/img/shop/holiday-hand-wine-holder-bottle.jpg",
+          "/assets/img/shop/holiday-hand-wine-holder-1.jpg",
+          "/assets/img/shop/holiday-hand-wine-holder-2.jpg",
+          "/assets/img/shop/holiday-hand-wine-holder-4.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large",
+        "_note": "Gene holds a commercial licence for the model from its maker (13 Nov 2026). Never name or tag it after any film or book character."
+      },
+      {
+        "id": "merry-tree-sign",
+        "name": "Merry Christmas Tree Sign",
+        "category": "christmas",
+        "type": "Sign",
+        "blurb": "Flowing script shaped like a tree, in red and green, topped with a star.",
+        "price": 1500,
+        "images": [
+          "/assets/img/shop/merry-tree-sign-1.jpg"
+        ],
+        "show": true,
+        "available": true,
         "ship": "small"
+      },
+      {
+        "id": "reindeer-wine-holder",
+        "name": "Reindeer Wine Holder",
+        "category": "christmas",
+        "type": "Wine holder",
+        "blurb": "A resting reindeer in metallic silver that cradles a bottle. A hostess gift that stays out all season.",
+        "price": 3000,
+        "images": [
+          "/assets/img/shop/reindeer-wine-holder-bottle.jpg",
+          "/assets/img/shop/reindeer-wine-holder-1.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large"
+      },
+      {
+        "id": "santa-bowl",
+        "name": "Santa Belly Bowl",
+        "category": "christmas",
+        "type": "Candy bowl",
+        "blurb": "Red suit, black belt, gold buckle and little boots. Made for candy or keys.",
+        "price": 3000,
+        "images": [
+          "/assets/img/shop/santa-bowl-1.jpg",
+          "/assets/img/shop/santa-bowl-2.jpg"
+        ],
+        "show": true,
+        "available": true,
+        "ship": "large"
       }
     ],
     "pricesConfirmed": true,
