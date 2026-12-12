@@ -12,5 +12,6 @@
   "ship": "large",
   "show": false,
   "available": true,
-  "added": "2026-11-13"
+  "added": "2026-11-13",
+  "notes": "Retired: replaced by elf-sleigh-set (13 Nov 2026). Keep the id retired."
 }
