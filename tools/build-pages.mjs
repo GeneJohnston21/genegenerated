@@ -49,7 +49,7 @@ function page(x) {
   };
   const priceText = (y) => (y.askOnly ? "Made to order" : money(y.price));
   const tag = [w.sub && w.sub.label, x.type].filter(Boolean).join(" · ");
-  const card = (y) => `<a class="shop-card shop-link" href="/shop/${esc(y.id)}/"><div class="shop-img"><img src="${esc(y.images[0])}" alt="" loading="lazy" width="1000" height="1000"></div><div class="shop-body"><h3>${esc(y.name)}</h3><div class="shop-buy"><span class="price">${priceText(y)}</span></div></div></a>`;
+  const card = (y) => `<a class="shop-card shop-link" href="/shop/${esc(y.id)}/"><div class="shop-img"><img src="${esc(y.images[0])}" alt="${esc(y.name)}" loading="lazy" width="1000" height="1000"></div><div class="shop-body"><h3>${esc(y.name)}</h3><div class="shop-buy"><span class="price">${priceText(y)}</span></div></div></a>`;
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -81,7 +81,7 @@ function page(x) {
     <div class="pp-grid">
       <div class="pp-gallery">
         <img class="pp-main" src="${esc(imgs[0])}" alt="${esc(x.name)}" width="1000" height="1000" data-main>
-        ${imgs.length > 1 ? `<div class="pp-thumbs">${imgs.map((src, i) => `<button type="button" data-thumb="${esc(src)}" aria-label="Photo ${i + 1} of ${imgs.length}" aria-pressed="${i === 0}"><img src="${esc(src)}" alt="" width="160" height="160" loading="lazy"></button>`).join("")}</div>` : ""}
+        ${imgs.length > 1 ? `<div class="pp-thumbs">${imgs.map((src, i) => `<button type="button" data-thumb="${esc(src)}" aria-label="Photo ${i + 1} of ${imgs.length}" aria-pressed="${i === 0}"><img src="${esc(src)}" alt="${esc(x.name)}, photo ${i + 1}" width="160" height="160" loading="lazy"></button>`).join("")}</div>` : ""}
       </div>
       <div class="pp-info">
         <p class="shop-cat">${esc(tag)}</p>
@@ -116,7 +116,7 @@ for (const x of items) {
   fs.writeFileSync(path.join(out, x.id, "index.html"), page(x));
 }
 
-const urls = ["/", "/custom.html", "/design.html"].concat(items.map((x) => `/shop/${x.id}/`));
+const urls = ["/", "/custom", "/design"].concat(items.map((x) => `/shop/${x.id}/`));
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
 console.log(`built ${items.length} product pages + sitemap (${urls.length} urls)`);
